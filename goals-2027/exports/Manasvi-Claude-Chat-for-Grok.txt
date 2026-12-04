@@ -1,0 +1,856 @@
+# My conversation with Claude: 2027 life roadmap
+
+> **For Grok:** This is the complete record of my conversation with Claude, an AI assistant, about my goals for 2027. It has four parts:
+> 1. **The conversation.** My messages are copied word for word. Claude's replies are copied as it wrote them. The work Claude did between replies (reading my files, building documents) is noted in *italics*.
+> 2. **What my uploaded files contained.** I attached 4 files that you can't see, so this part summarizes them.
+> 3. **The full plan Claude wrote.** All 9 documents, word for word.
+> 4. **The 12-month upskill calendar** as a table.
+>
+> The plan starts in August 2026, and this conversation took place in late 2026. My question for you is at the very end.
+
+---
+
+## PART 1: THE CONVERSATION
+
+### Message 1: Me
+
+*(Attached 4 files: `Assignment (1)(1).docx`, `Assignment_2.xlsx.pdf`, `Assignment_Week_3_.pdf`, `Manasvi_Mishra_Doc.pdf`. Their contents are summarized in Part 2.)*
+
+> See my goal is to hit 5 million followers by mid of 2027 how it will happen i do not know you are youtube algorithm master and inmstagram marketer with 10 million followers and you know all in and out of internet. Now I have hired you as my personal assistant to make me reach my goal on both channels and 1 million on linkedin I do not believe in slow growth [right ways but consistency and hardwork are keys] I have the goal to get 5 crores by mid 2027 via brand collabs my earnings and stuff you klnow my each weakness , my knowledge [ don't rely on resume] here is my reality i want to live a dream life how i do  not know take the dr. joe manifestation technique alter the reality for me i do not care all i know is I want the whole world to know me I cannot leave this pity life thats all... you understand? now do these 10 tings prepare 1 one year full fledged upskill calendar to reach me 70 lpa by 2027 remote role i do not want to year impossible i know people do it , i am ready for career change persnality change give me the sheet with and every fucking resource link. 2nd thing i am 90 kg wanna reach 50 kg by 2027 mid super sexy how again i fdo not know give me path and i want my hair beautiful dense and silky you got it? sam daam dand bhed what works make it work... 3. i wanna to become higher energy being do not live this chindu life non spiritual boring so et me change it. 4th- side business i wanna do let me attract network, influential people with dr. joe menifestation 5. i wanna learn one new language with highest level grip on english ielets top band help me. 6. my content calendsr to get 5 million followerr 7. habit tracker to not miss any thing a discilpined life 8. i wanna finish 10 book in 5 months also learn more powerful skill help me. also by 2028 i wanna have my bunglow house and a premium 8 seater car dr. joe process to achieve it. 9. i want you to take me away from the gult that i am late 10. my mirzapur home renovation needs 40 lakh that also be earned by 2027 make a roadmap document it set my goals help me achieve them... ready steady go and last suggest me one music instrument which i should learn.... [my primary goal is to become social media sensation and switch to a crazy gaming remote compny] also you know other problem sort them all
+
+### Reply 1: Claude
+
+*(Claude first said it would read all the uploaded files before planning, so the plan would be built on my actual situation. It read my resume and personal document, my writing samples and my course assignments. Then it wrote 9 roadmap documents plus 2 spreadsheet templates. Those documents are reproduced in full in Part 3.)*
+
+Done, Manasvi. Your complete 2027 roadmap — all 10 asks plus the extras — is committed and pushed to the `claude/personal-goals-2027-roadmap-arr8bc` branch of your `writer` repo, in a new `goals-2027/` folder: a master README plus 8 detailed plans and 2 spreadsheet templates (the upskill calendar with every resource link, and the habit tracker).
+
+**The one strategic decision that ties everything together:** you don't have 10 goals, you have one flywheel — **"The Rebuild": document your entire transformation in public**, narrated in the Hindi storytelling voice you already have on `itsme_vishra`. The weight loss, the debt payoff, the job switch, the Mirzapur renovation, even the ukulele — all of it is content. You told me you're "boring" with no story; I read your doc, your poems, and your resume, and that's simply false. A girl from Mirzapur who took a drop, taught herself performance marketing, cut CAC from 600 to 75, and is now rebuilding her body, money, and career alone in Bangalore — that's a *series*, and you're the narrator it needs.
+
+**Where I was honest instead of obedient — read these parts first:**
+
+- **50 kg by mid-2027: overruled, with receipts.** Losing 40 kg in 11 months is a crash diet, and crash dieting causes exactly the hair shedding you're trying to escape — your two goals contradict each other at that pace. The plan targets 68–72 kg by mid-2027 through 0.5–0.75 kg/week, strength training, and 100g protein/day, which gets you the *look* you want plus the hair. Also: one ₹2K blood panel in week 1 (thyroid, ferritin, vitamin D) — it's the most common hidden cause of both weight and hair struggles.
+- **5M followers / ₹5Cr / 70 LPA:** nobody can schedule these, and anyone who promises them is selling you something. So every goal has Base / Strong / Outlier tiers — we build the system *for* the outlier (250 reels, 150 LinkedIn posts, 8 applications/week), plan money *on* the base (₹19–35L total income), and celebrate the strong (₹45–85L, 300K–1M followers). Your fastest real path to big remote money is **UA Creative Strategist at a global gaming studio** — it's literally the job you already do at FRND, renamed and sold to companies that pay in dollars.
+- **Your career headline is the CAC 600→75 story.** That one result, written up properly, is worth more than any certificate in the calendar.
+- **Money sequence is strict:** debt zero first, then emergency fund, then the renovation *in phases* — phase 1 (₹8–12L, your parents' comfort core) is fundable by late 2027 even in the base scenario. Bungalow and the 8-seater stay on the vision board with hard math gates so optimism never buys you an EMI trap.
+- **Dr. Joe:** the plan keeps the daily practice — 15-min morning future-self meditation, mental rehearsal, elevated emotion — and is honest about *why* it works (attention, identity, state), not physics-bending. Believe as deeply as you like; I only require the practice.
+- **The guilt:** file 04 has a full section answering the 10 questions from your own doc, including "am I late" (you went from Shopify order-entry to paid-content manager in 4 years — that's a steep curve, not a wasted one) and "is there a voice in my writing" (yes — your limerick's last-line twist is genuinely funny, and comic timing can't be taught).
+
+**Your instrument: the ukulele.** ₹2–3K, chords in two weeks, and poetry + ukulele + your narration voice is a content format almost nobody in Hindi is doing.
+
+**This week, only three things:** book the blood test, do the debt-list evening, and ship one reel. The whole machine starts Monday, August 3rd — everything else is in the repo waiting for you. Sunday review, every week, non-negotiable. I'm not going anywhere — come back with your numbers and we adjust.
+
+### Message 2: Me
+
+> share in pdfs and spreadsheets
+
+### Reply 2: Claude
+
+*(Claude converted the documents into styled PDFs and built two Excel workbooks.)*
+
+Done — three files just landed for you, and everything is also pushed to your repo branch:
+
+**📕 Manasvi-2027-Complete-Roadmap.pdf** — all 9 sections in one styled document with a cover and table of contents: master plan, career, content engine, body & hair, mind & spirit, money map, English & Spanish, books, and the habit system. This is the one to keep on your phone and re-read every Sunday.
+
+**📊 Upskill-Calendar-2026-27.xlsx** — two sheets: the month-by-month calendar (Aug 2026 → Jul 2027, with learn/build/network/checkpoint columns) and a **Resource Library** sheet with all 42 resources as clickable links, sorted by area (career, IELTS, Spanish, fitness, tools) with cost and what each one is for.
+
+**✅ Habit-Tracker-2026-27.xlsx** — a working tracker, not just a template: a "How to use" sheet with the 8 habits and their minimum-viable versions plus a filled example day, a **Tracker** sheet with all 365 days pre-dated (put a 1 in the cream cells; score and green-day compute themselves, and green days highlight automatically), and a **Weekly Review** sheet for all 52 Sundays where the green-day count pulls in on its own — you just fill weight, reels shipped, debt balance, and your one change for next week.
+
+If you'd rather share sections separately (say, send just the body plan to a friend), the repo also has each section as its own PDF under `goals-2027/exports/pdf/` — nine files from `00-Master-Roadmap.pdf` to `08-Habit-System.pdf`. Say the word and I'll send any of them here directly.
+
+Both workbooks open fine in Excel and Google Sheets (upload to Drive if you want it on your phone). First cell to fill: **August 1st, habit tracker, Tracker sheet, row 2.**
+
+### Message 3: Me
+
+> put everything in one sheet
+
+### Reply 3: Claude
+
+*(Claude built one Excel file with 13 tabs and tested its formulas with sample data.)*
+
+I've sent you **Manasvi-2027-Everything.xlsx**: the whole plan in one Excel file. Each area has its own tab, because a 365-day tracker plus every plan on a single tab wouldn't be usable. Start on the **Dashboard** tab. It updates itself and links to every other tab.
+
+**The 13 tabs:**
+1. **Dashboard:** your three tasks for this week, a live scoreboard, the goal targets, the year at a glance, and your 10 asks, each linked to the tab that answers it.
+2. **Goals and Milestones:** all 39 checkpoints in date order, each with a status dropdown.
+3. **Upskill Calendar:** the 12 months with links, a status column, the realistic pay ladder and the freelance plan.
+4. **Resources:** 44 resources, all clickable.
+5. **Content Engine:** a follower ladder that shows "Hit" or "Behind" when you enter your real numbers, plus your niche, pillars, weekly routine and the income ladder.
+6. **Body and Hair:** a checklist for the blood tests, food rules, a protein counter that checks you're at 90–110 g, training, hair care and weight targets.
+7. **Mind and Spirit:** the daily practice and straight answers to your 10 questions.
+8. **Money Map:** a salary-split calculator (enter your take-home pay) and a debt list that adds up your total and average interest rate. Also the renovation phases and the bungalow and car rules.
+9. **English and Spanish**
+10. **Books and Skill:** the 10 books with status dropdowns, and the ukulele plan.
+11. **Habit System:** the rules, with a filled-in example day.
+12. **Habit Tracker:** 365 days. Type 1 for each habit you did, and the score and green days fill in on their own.
+13. **Weekly Review:** your Sunday numbers, which feed the Dashboard.
+
+**How to use it:** you only type in the cream-coloured cells (blue text). Everything else calculates itself. I tested it with sample entries and the Dashboard picked up every one correctly.
+
+**The start date needs a decision.** The plan was dated to start August 1, 2026, and today is December 1. To start fresh today, change one cell: **Habit Tracker → B3**. All 365 days and the weekly reviews will move with it. The milestone and calendar dates are still August-based, so if you'd like me to shift the whole plan to start now, just say so.
+
+It also opens in Google Sheets if you upload it to Drive, which is easiest for logging habits from your phone. A copy is pushed to your `writer` repo with the earlier files.
+
+### Message 4: Me
+
+> put everything is one sheet
+
+### Reply 4: Claude
+
+*(Claude understood this to mean one single tab and rebuilt the workbook as one long sheet with a clickable index, then tested it again with sample data.)*
+
+I've sent you **Manasvi-2027-One-Sheet.xlsx**. This time everything is on a single sheet, top to bottom, with no other tabs.
+
+**Getting around:** the top of the sheet has an **index** with 16 clickable sections. Click one to jump there. The **"↑ Back to index"** link in the top-right corner stays visible while you scroll, so you can always get back.
+
+**Order on the sheet:**
+1. Start this week
+2. Live scoreboard
+3. Strategy and goal targets
+4. Year plan and rules
+5. Milestones by date
+6. Upskill calendar (career)
+7. All resource links
+8. Content engine
+9. Body and hair
+10. Mind and spirit
+11. Money map, with the salary-split and debt calculators
+12. English and Spanish
+13. Books, power skill and ukulele
+14. Habit system
+15. Weekly review (53 weeks)
+16. Daily habit tracker (365 days)
+
+The tracker is at the very bottom because it's the longest part.
+
+**How to use it:** type only in the cream cells with blue text. The scoreboard near the top updates itself from what you enter further down. I tested it with sample entries for habits, weight, debt, followers, books and milestones, and every number came out right.
+
+**Start date:** the cell at the top (D4) is still set to August 1, 2026. Change it to today and all 365 days and weekly reviews move with it.
+
+It's also saved to your `writer` repo, next to the earlier multi-tab version.
+
+### Message 5: Me
+
+> share complete chat to be shared wioth grok
+
+*(This file is Claude's answer to that message.)*
+
+---
+
+## PART 2: WHAT MY UPLOADED FILES CONTAINED
+
+Claude read these before writing the plan. I've left out my contact details.
+
+**1. Personal document + resume (`Manasvi_Mishra_Doc.pdf`)**
+- **Me:** Manasvi Mishra, 27, from Mirzapur, Uttar Pradesh, now working in Bangalore. I took a drop year after 12th (PCM, 58.8%).
+- **Education:** Bachelor's in Hospitality & Tourism Management, Banaras Hindu University (2018–21). MBA in Marketing & HR, AKTU (2023–25), done while working.
+- **Work:**
+  - WikiEagle (2021–22): Shopify store and social media.
+  - Perfarmers Global (2022): data management and email marketing.
+  - AAYM (2022): virtual assistant, outreach and lead generation.
+  - PhysicsWallah (Feb 2023 – Jul 2025): social media marketing associate, writing scripts, captions and campaign creatives.
+  - FRND (Jul 2025 – now): Social & Paid Content Manager. I write ad copy and meme concepts for the gaming and social verticals, and helped cut CAC on UAE campaigns from about 600 to 75.
+- **Work samples:** my own Instagram narration reels (`itsme_vishra`), podcast episodes on Spotify, and FRND Instagram creatives.
+- **My situation, in my own words:** I'm in debt and have saved zero. I feel my salary doesn't match my work, and I've asked for a raise. I feel stuck and see a lot of office politics. I love writing but I'm not consistent and don't know how to begin. I want a career in content strategy and writing, mainly to support my family so they never have to think before spending. I describe myself as boring: I don't travel, dance or sing, and I hesitate to talk to people because I feel I don't fit in.
+- **10 questions I wrote down** (Claude answered all of them; see section 04 in Part 3): Why do I always feel I'm late? How do I write better when I don't consume much content? Do I have a real shot at writing as a career? My peers are settled and I'm still figuring out basics. How do I find my big thing? Can I freelance now with no portfolio, network or savings, and will AI replace me? Is there a real voice in my writing? The pressure of supporting my family freezes me when I write. My life isn't interesting enough to write about. Why do I keep stopping everything I start?
+
+**2. Writing samples (`Assignment (1)(1).docx`)**
+- A Hindi poem inspired by the villanelle form, with two refrains: "अब शायद वो कभी नहीं आएगा" / "ये उसे कौन समझाएगा?"
+- A Hindi limerick about a cat, ending with the twist "बिल्ली ने खा ली दवा".
+- Two English/Hinglish limericks.
+
+**3. Writing-course assignments (`Assignment_2.xlsx.pdf`, `Assignment_Week_3_.pdf`)**
+- Brand archetype sheets mapping about 30 companies (Apple, Nike, Amul, CRED, Zomato and others) and characters from the Ramayana and Mahabharata to the 12 brand archetypes.
+- "Imagery" exercises in English and Hindi, rewriting plain sentences as vivid images.
+- Website teardowns of PhysicsWallah and Paytm (promise, picture, proof, push).
+- "I want X, I do Y, because of Z" audience-insight exercises for Parle-G and Maggi.
+
+---
+
+## PART 3: THE FULL PLAN CLAUDE WROTE (all 9 documents, word for word)
+
+Some links inside these documents point to files in my GitHub repo. You can ignore them; every document is included in full below.
+
+
+
+<!-- ===================== 00 · Master roadmap ===================== -->
+
+# MANASVI 2027 — The Master Roadmap
+
+**Owner:** Manasvi Mishra · Mirzapur → Bangalore → the world
+**Horizon:** July 2026 → mid-2027 (with 2028 gates)
+**Status:** ACTIVE. Reviewed every Sunday night.
+
+---
+
+## Read this first (the honest contract)
+
+You asked me to be your YouTube-algorithm-master, 10-million-follower marketer. Here's the truth, because you deserve a strategist, not a salesman: I'm an AI. I don't have followers. What I *do* have is the pattern library of how accounts actually grow, how creators actually get paid, how people actually switch into high-paying remote roles — and zero incentive to lie to you.
+
+So this plan runs on three rules:
+
+1. **I will never tell you something is guaranteed when it isn't.** Nobody — no guru, no agency, no manifestation coach — can *schedule* 5 million followers. Anyone who promises that is selling you something.
+2. **You control inputs, not outcomes.** So every goal in this plan is translated into inputs you fully control (posts shipped, workouts done, applications sent), with outcome milestones as checkpoints — Base / Strong / Outlier.
+3. **Your own words are the strategy: "right ways, but consistency and hardwork are keys."** That's the whole plan. Sam-daam-dand-bhed sounds powerful, but you're a performance marketer — you already know bought followers and engagement pods *kill* reach and brand deals (brands audit accounts with tools like HypeAuditor before paying). The only "cheat codes" that actually work are speed, volume, format-cloning, and collabs. All of those are in here.
+
+**Why you, specifically, can do this:** You cut CAC from ~600 to ~75 on UAE campaigns. You write poetry with actual rhythm in two languages. You already narrate on camera. You went from a Shopify back-office job in 2021 to running paid content for a funded consumer app in 2025 — that's not "late," that's a steep curve. We're now pointing that curve at bigger targets.
+
+---
+
+## The One Strategy (everything connects)
+
+You don't have 10 separate goals. You have **one flywheel** with 10 spokes:
+
+```
+  DOCUMENT THE CLIMB (content)
+        │
+        ▼
+  Audience grows ──► Brand deals + freelance clients + job offers
+        │                          │
+        ▼                          ▼
+  Confidence + proof         Money: debt → savings → renovation
+        │                          │
+        ▼                          ▼
+  Better body, mind, skills ──► Bigger story to document
+```
+
+Your niche is not "motivation." Your niche is **you, live, on the record**: a 27-year-old from Mirzapur rebuilding her body, money, career, and mind in public — narrated in the Hindi storytelling voice you already have. The weight loss is content. The career switch is content. The Mirzapur house renovation is content (renovation content is *huge*). The books, the ukulele, the Spanish — content. Every goal you hit makes the audience bigger, and the audience makes every goal easier. That's how "the whole world knows me" actually happens: not by going viral once, but by being impossible to stop watching for 12 months.
+
+---
+
+## The 10 asks → where they live
+
+| # | Your ask | File |
+|---|----------|------|
+| 1 | 1-year upskill calendar → high-paying remote (gaming) role | 01-career-70lpa.md + upskill-calendar.csv |
+| 2 | 90 kg → goal body + dense silky hair | 03-body-hair.md |
+| 3 | Higher-energy, spiritual, non-"chindu" life | 04-mind-spirit.md |
+| 4 | Side business + attracting network/influential people | 05-money-map.md + 01-career-70lpa.md |
+| 5 | New language + IELTS top band English | 06-english-language.md |
+| 6 | Content calendar → 5M followers | 02-content-engine.md |
+| 7 | Habit tracker / disciplined life | 08-habit-tracker.md + habit-tracker.csv |
+| 8 | 10 books in 5 months + one more power skill | 07-books-learning.md |
+| 9 | Kill the "I am late" guilt | 04-mind-spirit.md — read it first |
+| 10 | ₹40L Mirzapur renovation + ₹5Cr + bungalow + 8-seater by 2028 | 05-money-map.md |
+
+**Bonus ask — which instrument: the ukulele.** Reasons: 4 strings, playable chords in 2 weeks, full songs in a month, costs ₹2–3K, fits in a backpack, and — this is the real reason — *you write poetry*. Poetry + ukulele + your narration voice = a content format almost nobody in Hindi is doing. Keyboard is the alternative if you ever want to produce music; start with uke. 15 min/day, that's it. (Free: "Ukulele Underground" and "Bernadette Teaches Music" on YouTube.)
+
+---
+
+## Goal ledger — Base / Strong / Outlier (mid-2027 checkpoints)
+
+"Base" = what happens if you just execute the inputs. "Strong" = top-5% execution + some luck. "Outlier" = format-market fit hits; cannot be scheduled, only earned by staying in the game.
+
+| Goal | Base | Strong | Outlier (your stated goal) |
+|------|------|--------|----------------------------|
+| Instagram + YouTube followers | 50–150K | 300K–1M | **5M** |
+| LinkedIn followers | 10–25K | 50–100K | **1M** (note: fewer than ~20 people in India have 1M on LinkedIn — 50K already puts you in the top fraction of a percent and gets you every job/brand benefit 1M would) |
+| Total annual income (salary + freelance + creator) | ₹15–25L | ₹35–70L | **₹5Cr** (top-100-creator territory; see money map for the math) |
+| Remote role comp | ₹18–25 LPA | ₹30–45 LPA (international remote) | **₹70 LPA** |
+| Weight | 78–80 kg | 68–72 kg | 62–65 kg (see body file for why "50 kg by mid-2027" is the one target I'm overruling — it would cost you your hair goal and probably a rebound; the *look* you want is a composition number, not a scale number) |
+| Debt | Zero, + ₹1.5L emergency fund | + ₹4–6L invested | + renovation phase 1 funded |
+| Mirzapur renovation | Plan + costed BOQ ready | Phase 1 (₹8–12L) done | Full ₹40L |
+
+**The deal:** we build the system *for* the Outlier column, we plan finances *on* the Base column, and we celebrate anything in Strong. That's how ambitious people stay in the game long enough to get lucky.
+
+---
+
+## The year at a glance
+
+| Quarter | Theme | Non-negotiables |
+|---------|-------|-----------------|
+| **Q3 2026 (Aug–Oct)** | FOUNDATION. Content engine starts. Debt attack starts. Body protocol starts. Habits installed. | 4 reels/wk shipped · 3 LinkedIn posts/wk · gym 3×/wk · reading 25 pg/day · debt list made, avalanche started |
+| **Q4 2026 (Oct–Dec)** | PROOF. First 10K followers. Portfolio site live. First freelance clients. 10-books goal finishes Dec. | First paid collab or freelance gig · resume rewritten around CAC story · 8 job applications/wk begins |
+| **Q1 2027 (Jan–Mar)** | LEVERAGE. Job-switch sprint (gaming/consumer, remote-first). IELTS sprint (8 weeks). 50K+ followers push. | Interview pipeline live · salary negotiation with BATNA · Spanish A2 |
+| **Q2 2027 (Apr–Jun)** | HARVEST. New role signed. Creator income systematized. Renovation phase 1 funded or scheduled. | New comp locked · media kit + agency outreach · Mirzapur BOQ + contractor |
+
+---
+
+## Answers to the 10 questions you wrote in your doc
+
+You wrote 10 questions in your personal doc. You asked for honesty. Here it is, short:
+
+1. **"I always feel I am very late."** You took a drop, did hospitality, and *still* got from Shopify order-management to paid-content manager at a funded app in 4 years. That's a faster slope than most people who "started on time." Late is a feeling, not a fact — and the feeling is fully addressed in 04-mind-spirit.md. Ankur Warikoo started creating at ~38. You're 27 with a decade head start on him.
+2. **"I don't consume much content — how do I write better?"** Good news: that's an advantage (you're not derivative). Consume *deliberately*: 30 min/day of study-watching (not scrolling) with notes — covered in the content file.
+3. **"Do I even have a real shot at making writing my livelihood?"** Yes — but not as "a writer for hire" (that market is commoditizing). As a **voice**: narration + strategy + performance data. That combination is rare and AI-resistant. Your writing is the engine of everything in this plan.
+4. **"My peers are settled, I'm figuring out basics."** Your peers who settled at 25 bought their ceiling. You're buying a slope. In 3 years this comparison will embarrass you in the other direction.
+5. **"How do I find my big thing when I'm lost?"** You don't find it by thinking, you find it by shipping. The big thing reveals itself around month 4–6 of consistent output — it's whichever format the audience keeps pulling out of you.
+6. **"Can I start freelancing right now with no portfolio, no network, no savings?"** You have a portfolio — FRND reels with install numbers behind them and a CAC-600→75 story. Start-this-month plan is in 05-money-map.md. **AI fear:** real for generic copy, not for people who *direct* AI. You're literally already doing this (your custom Claude skills for FRND scripts). You're on the right side of the wave.
+7. **"Is there a voice in my writing or am I starting from zero?"** There is a voice. The villanelle refrains land, and the limerick's last-line twist (बिल्ली ने खा ली दवा) is *actually funny* — comic timing can't be taught. What's missing is volume and editing, both of which are just reps. You are not starting from zero; you're starting from unpublished.
+8. **"The pressure of writing to support family freezes me."** Separate the two: money is made by the *system* (job + freelance + content machine), so your writing doesn't have to carry the rent on every line. Freed from that, it gets better — and then, ironically, it earns. More in 04-mind-spirit.md.
+9. **"I'm boring, I don't have a story worth telling."** You're a girl from Mirzapur who took a drop, was told she was average, moved alone to Bangalore, and is now attempting a public 12-month rebuild of her entire life. That's not boring; that's a *series*. "Boring" people are the most relatable narrators on the internet — the extraordinary ones are the least.
+10. **"I keep stopping. What's wrong with me?"** Nothing is *wrong* with you — you've been running willpower-based systems, which fail for everyone. The fix is environment + minimum-viable-days + never-miss-twice, all built into 08-habit-tracker.md.
+
+---
+
+## Rules of the game (12 months)
+
+1. **Ship > perfect.** A posted 7/10 reel beats an unposted 10/10.
+2. **Never miss twice.** Missing one day is life; missing two is a new habit.
+3. **No new debt. No bought followers. No shortcuts that cost the account.**
+4. **Sunday review, 30 minutes, non-negotiable** — update the habit tracker, count the week's inputs, adjust one thing.
+5. **Comparison fast:** mute every account that makes you feel behind. You compete with Manasvi-of-last-quarter, nobody else.
+6. **Everything is content.** Bad week? Document it. Rejection? Document it. This removes the pressure to be impressive — you only have to be honest.
+7. **Protect sleep like income.** Every system in this plan runs on it.
+
+---
+
+
+<!-- ===================== 01 · Career ===================== -->
+
+# 01 · Career — The Road to a High-Paying Remote (Gaming) Role
+
+**Goal as stated:** ₹70 LPA remote role by 2027, ideally a "crazy gaming remote company."
+**Honest math first, then the exact plan.**
+
+---
+
+## The honest math
+
+Your current comp is (from your own doc) below market and you're in debt. Nobody goes from that to a ₹70 LPA *salary* in 12 months through courses — that's not pessimism, it's how comp bands work. Here's what *is* real:
+
+| Path | 12-month realistic comp | Who pays it |
+|------|--------------------------|-------------|
+| Creative Strategist / Content Lead, Indian consumer startup | ₹15–25 LPA | CRED, Zepto, Dream11, MPL, Meesho, fintechs |
+| **UA Creative Strategist, global mobile-gaming studio (remote)** | **₹30–45 LPA ($35–55K)** | Kwalee, Tripledot, Homa, Voodoo, Playrix, SciPlay, Scopely |
+| Senior UA / Creative Lead (18–30 months out) | ₹50–80 LPA ($60–90K) | Same studios, one level up |
+| **Salary + freelance + creator income stacked** | **₹25–70L total in year one** | This is the honest route to your number |
+
+**The thesis:** Your FRND work — performance creatives that cut CAC from ~600 to ~75, on gaming and social verticals — is *exactly* the job called **User Acquisition (UA) Creative Strategist** in mobile gaming. It's one of the few marketing roles where global studios hire remotely from India and pay international-ish salaries, because performance is measurable and language/timezone barely matter. You are not "changing careers." You are renaming what you already do and selling it to a global market. ₹70 LPA is the *second* jump on this ladder, not the first — but total income (salary + freelance + creator) can plausibly cross ₹40–70L in the Strong scenario by mid-2027. That's the honest version of your goal, and it's worth everything you'll put into it.
+
+---
+
+## Your positioning (memorize this)
+
+> "Performance creative strategist for mobile gaming & consumer apps. I write and direct short-form ads that cut acquisition costs — took CAC from ~600 to ~75 on UAE campaigns at FRND — across Hindi, English, Tamil, Telugu, Kannada, Malayalam markets, using AI-assisted pipelines I build myself."
+
+Every resume line, LinkedIn headline, portfolio page, and interview answer hangs off that sentence.
+
+---
+
+## The 12-month calendar (Aug 2026 → Jul 2027)
+
+> Also in spreadsheet form: upskill-calendar.csv. ~1 hr/day weekdays + one deep Saturday block. Each month has: LEARN (with links), BUILD (proof-of-work — this is what gets you hired, not certificates), and CHECKPOINT.
+
+### Month 1 — Aug 2026 · «Speak the language of UA»
+- **LEARN:** Mobile growth metrics cold: CAC, CPI, ROAS, LTV, D1/D7/D30 retention, payback windows.
+  - Mobile Dev Memo (Eric Seufert) — https://mobiledevmemo.com (read the canon articles)
+  - AppsFlyer glossary + learning hub — https://www.appsflyer.com/glossary/
+  - Meta Blueprint (free) — https://www.facebookblueprint.com — do the performance/media-buying paths
+- **BUILD:** Rewrite resume + LinkedIn around the positioning sentence. One-page "CAC 600→75" case study (problem → insight → creative → result). Get the numbers you're allowed to share approved.
+- **CHECKPOINT:** LinkedIn headline changed; case study #1 published as a LinkedIn post.
+
+### Month 2 — Sep 2026 · «Understand the gaming business»
+- **LEARN:** How mobile games make money (F2P economics, ad monetization vs IAP, genres, hybridcasual).
+  - Deconstructor of Fun blog + podcast — https://www.deconstructoroffun.com
+  - GameDiscoverCo newsletter — https://newsletter.gamediscover.co
+  - Two & a Half Gamers podcast (UA/creative-focused, very practical) — on Spotify/YouTube
+  - Play 5 top-grossing games seriously (one hybridcasual, one casual, one RPG, one social/casino, one Indian RMG) and note their ad creatives via the Facebook Ad Library — https://www.facebook.com/ads/library
+- **BUILD:** Publish teardown #1: "I analyzed 50 ads of [game X] — here's their creative strategy," as LinkedIn post + IG reel.
+- **CHECKPOINT:** 2 teardowns live. You can explain hybridcasual UA to a stranger.
+
+### Month 3 — Oct 2026 · «Creative strategy craft»
+- **LEARN:** Hooks, ad formulas, UGC frameworks, creative testing.
+  - Marketing Examples (Harry Dry) — https://marketingexamples.com
+  - VeryGoodCopy (free micro-lessons) — https://www.verygoodcopy.com
+  - CXL blog (free articles) — https://cxl.com/blog/
+  - Study 100 winning ads in Foreplay/TikTok Creative Center — https://ads.tiktok.com/business/creativecenter
+- **BUILD:** Spec-ad portfolio: script + storyboard 6 ads for 2 games you *don't* work for (this is what gaming studios actually ask in interviews). Produce 2 of them yourself with CapCut.
+- **CHECKPOINT:** Portfolio site live (Notion or Carrd is fine) with 2 case studies + 6 spec ads.
+
+### Month 4 — Nov 2026 · «Data literacy» *(your differentiator vs other "creative" people)*
+- **LEARN:** SQL basics + cohort thinking + dashboards.
+  - SQLBolt (free, interactive) — https://sqlbolt.com
+  - Mode SQL tutorial — https://mode.com/sql-tutorial/
+  - Amplitude "Mastering Retention" playbook (free PDF) — https://amplitude.com/books
+  - GameAnalytics blog — https://www.gameanalytics.com/blog
+- **BUILD:** A simple creative-performance dashboard (Google Sheets is fine) analyzing your own FRND creatives: hook rate, hold rate, CTR, CPI by concept. Screenshot → case study #3.
+- **NETWORK:** India Game Developer Conference (IGDC), Hyderabad, usually Nov — https://indiagdc.com — go if at all possible; it's *the* room.
+- **CHECKPOINT:** You can write a SELECT-JOIN-GROUP BY query and read a retention curve.
+
+### Month 5 — Dec 2026 · «AI-assisted creative pipelines» *(your unfair advantage — you already do this)*
+- **LEARN:** Systematize what you're doing with Claude: prompt libraries per format, batch script generation, AI video/image tools for ad variants.
+  - Anthropic's free courses — https://anthropic.skilljar.com
+  - DeepLearning.AI short courses (free) — https://www.deeplearning.ai/short-courses/
+- **BUILD:** Document your pipeline: "How I generate 30 tested ad scripts a week with AI" — this single artifact will get you interviews. Publish a sanitized version.
+- **CHECKPOINT:** Pipeline doc live; 10 job-target companies listed with named hiring managers.
+
+### Month 6 — Jan 2027 · «Applications open»
+- **APPLY (8/week, every week from now):**
+  - Gaming jobs: https://hitmarker.net · https://www.workwithindies.com
+  - Remote boards: https://remotive.com · https://weworkremotely.com · https://wellfound.com
+  - Direct careers pages: Kwalee, Tripledot, Homa, Voodoo, Playrix, Scopely, SciPlay, Moon Active, Playtika; India: SuperGaming, Nazara, Dream11, MPL, Zupee, Games24x7, Krafton India
+  - LinkedIn with "Remote" + "creative strategist / UA / user acquisition / growth" alerts
+- **NETWORK:** 5 warm DMs/week to UA people (comment genuinely on their posts first; your teardowns are the icebreaker).
+- **CHECKPOINT:** 30+ applications out, 3+ conversations started.
+
+### Month 7 — Feb 2027 · «Interview machine»
+- **LEARN:** Interview loops for UA/creative roles = portfolio walkthrough + creative test (script 5 ads for our game in 48h) + metrics quiz. Rehearse all three.
+  - Mock with AI daily; record yourself; the STAR structure for the CAC story.
+- **BUILD:** 48-hour creative-test template ready so every take-home is fast and stunning.
+- **CHECKPOINT:** 2+ interview loops in progress. (IELTS sprint also starts this month — see 06-english-language.md.)
+
+### Month 8 — Mar 2027 · «Negotiate like a marketer»
+- Never accept the first number. Script: "I'm excited about this. Based on the scope and market for this role, I was expecting [top of band + 15%]. Can we close the gap?"
+- Your BATNA = current job + freelance income + other loops. Companies pay for people with options.
+- **CHECKPOINT:** Offer(s) in hand or pipeline refilled without panic (Base scenario says this may take until Q2 — that's normal, not failure).
+
+### Months 9–12 — Apr–Jul 2027 · «Land, stabilize, level»
+- Sign the best offer (optimize for: remote, comp, and *how much creative testing volume you'll own* — volume = your next case study = the ₹70 LPA jump 12–18 months later).
+- First 90 days in new role: over-index, document everything, ship one visible win.
+- Keep freelance + creator lanes running (see 05-money-map.md) — that's the stack that crosses your number.
+
+---
+
+## Freelance track (starts THIS month, parallel, 3–5 hrs/week)
+
+You asked: "can I start right now, with no portfolio, no network?" — You have both. This month:
+
+1. **Package one service:** "Performance ad scripts for apps — 10 hook-tested scripts in 72 hours." Price: ₹8–15K per pack to start; raise ₹5K every 3 clients.
+2. **Get 3 clients from warm circles:** DM every founder/marketer you've ever worked with at PW/FRND/AAYM orbit + 10 D2C/app founders on LinkedIn with one free sample script attached.
+3. **Deliver publicly:** every project (with permission) becomes a case-study post.
+4. Platforms as backup, not primary: Upwork profile keyword-loaded with "UA creative, ad scripts, UGC scripts, mobile gaming."
+
+Freelance is also your **side business seed** — if by Q2 2027 demand exceeds your hours, you raise prices, then productize (script packs, retainers), then subcontract a junior writer. That's the natural, non-fantasy version of "side business" (details in the money map).
+
+---
+
+## If FRND counters with a raise
+
+You asked for a salary match and are waiting. Take the raise if it comes — and continue this plan unchanged. A raise at FRND is a bigger BATNA, not a destination. Do not let one appraisal cycle decide your 2027.
+
+---
+
+
+<!-- ===================== 02 · Content engine ===================== -->
+
+# 02 · The Content Engine — Instagram + YouTube (goal: 5M) & LinkedIn (goal: 1M)
+
+**First, the math you'd demand from any media plan** (you're a performance marketer — you'd never buy a campaign without it):
+
+- 5M followers by mid-2027 means sustained non-follower reach of **tens of millions per month** for ~9 straight months. In India that has happened — to narration pages, comedy pages, transformation journeys — but it cannot be scheduled. It requires (a) a repeatable format people binge, (b) 300+ shipped attempts, (c) 2–3 breakout moments you *earn* by being present when they hit.
+- **Ladder we commit to (inputs → checkpoints):** 1K by Sep 2026 → 10K by Nov 2026 → 50K by Jan 2027 → 250K by Apr 2027 → 1M by Jul 2027 (Strong) → 5M (Outlier: the format catches fire; we build for it, we don't budget on it).
+- **LinkedIn:** fewer than ~20 people in India have 1M. 25–50K by mid-2027 = elite tier, gets you 100% of the career/brand value. That's the real target; 1M stays on the vision board.
+
+**Non-negotiable input:** ~250 reels + ~150 LinkedIn posts over 12 months. That's the whole secret. Everything below just makes those units better.
+
+---
+
+## Your niche (decided, stop deliberating)
+
+**"THE REBUILD" — a girl from Mirzapur rebuilds her whole life in public, narrated like a story.**
+
+Why this wins for you specifically:
+- Your proven asset is your **narration voice** (itsme_vishra reels, podcast episodes) + Hindi imagery writing (your course exercises are literally training this).
+- You don't need a lifestyle you don't have — the *lack* is the story. "Boring" is relatable; relatable scales in India.
+- Every other goal in this repo generates episodes: weight loss, debt payoff, job hunt, renovation, ukulele, Spanish. Free content forever.
+- Brand-safe and monetizable: fitness, beauty/hair, edtech, fintech, food brands all buy this audience.
+
+### Three pillars (rotate; 70/20/10)
+1. **Kahaani/Narration (70%)** — 45–90s narrated reels in your Hindi-imagery voice: micro-stories, observations, poetry, "Mirzapur memories," Bangalore-alone diaries. Mass-reach engine.
+2. **The Climb (20%)** — documentation: weigh-ins, debt counter, job-hunt updates, renovation progress. Builds *parasocial investment* — these people will follow you for years.
+3. **Ad-Brain (10%)** — "why this ad works" teardowns in Hinglish. Authority engine; feeds LinkedIn, brand deals, and job offers. (On LinkedIn this ratio flips: 70% Ad-Brain / 30% Climb.)
+
+**One channel identity everywhere:** same handle, same face, same intro line. Suggest keeping `itsme_vishra` or renaming to something ownable — decide once in week 1, never again.
+
+---
+
+## Platform plan
+
+| Platform | Cadence | What |
+|----------|---------|------|
+| Instagram (primary) | 4 reels/wk + daily stories | Pillars above; stories = raw daily proof (gym, desk, pages read) |
+| YouTube Shorts | Same 4 reels, reposted natively | Free second lottery ticket; costs 10 min/wk |
+| YouTube long-form | 1/month from Month 3 | 8–12 min "The Rebuild — Month N" vlog; this becomes your deepest asset by 2027 |
+| LinkedIn | 3 posts/wk | Ad-Brain teardowns, CAC lessons, freelance case studies, honest career-switch diary |
+
+## The weekly machine (fits around a full-time job)
+
+| Day | Block | Output |
+|-----|-------|--------|
+| Mon | 60–90 min evening | Write 4 scripts (AI-assisted drafts → your voice pass) |
+| Tue | 60 min | Record all narrations (batch, one lighting setup) |
+| Wed | 60 min | Edit 2 reels (CapCut templates) |
+| Thu | 60 min | Edit 2 reels + schedule week's LinkedIn posts |
+| Fri | 30 min | Analytics review: hook rate, avg watch %, saves, follows-per-reach |
+| Sat | 2–3 hr | Shoot visual B-roll + Climb episode + next week's ideas (10 hooks minimum) |
+| Sun | 0 content | Rest + Sunday review (see habit tracker) |
+
+**Posting:** 6–9 pm IST weekdays; trending audio at low volume under narration; covers with 4–6 word curiosity text; first line of caption = second hook.
+
+## 90-day sprint structure (repeat 4×)
+
+- **Days 1–30:** ship volume, try 6 formats, judge nothing.
+- **Days 31–60:** kill bottom 3 formats, double down on top 2, engineer one collab/duet per week.
+- **Days 61–90:** series-ify the winner ("Part 7 of paying off my debt…" — series are how accounts explode), pitch 5 micro-brand collabs.
+- **Metrics that matter (in order):** hook rate (>30% watch past 3s), average watch % (>70% on <60s), saves+shares, follows per 1K reach. Views are noise; these are signal.
+
+## What I will not let you do
+
+- Buy followers/engagement (brands check via HypeAuditor/Modash — fake numbers = zero brand money + throttled reach).
+- Post inconsistently in week 3 because week 2 "flopped." 90-day sprints judge formats, not days.
+- Copy trends outside your voice. Clone *structures*, never souls.
+
+## Monetization ladder (feeds 05-money-map.md)
+
+| Stage | Unlock | Realistic ₹ |
+|-------|--------|-------------|
+| 10K IG | Affiliate + small brand barters → first paid reels | ₹2–8K/reel |
+| 50K | Consistent brand slate (2–4/mo), UGC for brands | ₹10–25K/reel |
+| 100–300K | Agency representation; YouTube AdSense on long-form | ₹25K–1L/campaign |
+| 500K–1M | Retainers, ambassadorships | ₹1.5–4L/campaign |
+| 1M+ engaged | The ₹5Cr conversation becomes real (top-100 creator economics: 4–6 deals/mo at ₹3–8L + YouTube + products) | ₹1–5Cr/yr |
+
+Get a simple media kit at 10K (Canva — you're already a Canva person). Never quote first; ask their budget.
+
+---
+
+
+<!-- ===================== 03 · Body & hair ===================== -->
+
+# 03 · Body & Hair — 90 kg → strong, lean, camera-ready (+ dense silky hair)
+
+## The one place I'm overruling you (because you hired me to be honest, not obedient)
+
+**"50 kg by mid-2027" is the wrong target, and here's the receipts:**
+
+1. **The pace is a crash.** 40 kg in ~11 months = ~0.9 kg/week sustained. At that deficit your body eats muscle along with fat, metabolism adapts, and adherence collapses — this is *the* classic rebound setup.
+2. **It directly destroys your hair goal.** Crash dieting is one of the most common causes of telogen effluvium (massive hair shedding, hits 2–3 months after the crash). You cannot have "50 kg by mid-2027" *and* "dense silky hair." Pick — I pick hair + sustainable loss, and you get the sexy anyway, because:
+3. **"Super sexy" is a composition number, not a scale number.** A 65 kg woman who strength-trains looks dramatically better than a 50 kg woman who starved there — tighter waist, shape, glow, and skin that didn't sag through a crash.
+4. Whether 50 kg is even *healthy* depends on your height (at 155 cm it's fine; at 165 cm it's borderline underweight). We aim for a look and a range, not one number.
+
+**The actual plan:** lose **0.5–0.75 kg/week** → **~68–72 kg by mid-2027** (Strong scenario: 65). Then reassess with photos, not the scale. If at 65 you still want lower, we go there *slowly* in H2 2027. Deadline moves; destination doesn't. This is the "sam" of saam-daam-dand-bhed — the honest way happens to also be the only one that works.
+
+---
+
+## Before anything: one lab visit (Week 1, ~₹1.5–2.5K)
+
+Weight + hair + energy problems at 27 often share one hidden cause. Get: **TSH (thyroid), fasting glucose/HbA1c, ferritin + CBC (iron), Vitamin D, Vitamin B12.** If cycles are irregular, ask the doctor about a PCOS workup — it's extremely common, and if present it changes (and *explains*) everything about weight and hair, and it's manageable. Do not skip this. A ₹2K test can save a year of confused effort.
+
+## Food (vegetarian, hostel/PG-friendly Bangalore reality)
+
+- **Target:** ~1,500–1,650 kcal/day, **protein 90–110 g/day** — protein is simultaneously the fat-loss lever, the muscle keeper, AND the hair-building block (hair is literally protein). This is where all three goals converge.
+- **Daily protein skeleton (veg):** 200g dahi/greek yogurt (10–20g) · 100g paneer (18g) · 1 cup dal/rajma/chana (12–15g) · 50g soya chunks (26g!) · 1 scoop whey (24g, any standard brand, with milk post-workout). Eggs if you eat them: +2 = 12g.
+- **Plate rule:** ½ vegetables, ¼ protein, ¼ roti/rice. Rice is not the enemy; quantity is. Keep it simple over perfect.
+- **Rules, not diets:** no liquid calories (this alone is 5+ kg for most people) · sweets = 2 planned servings/week, guilt-free, not "cheat days" · eat before 9 pm · 3L water.
+- **Track:** HealthifyMe (Indian food database) — free tier is enough. Weigh daily, judge the **weekly average** only (daily numbers are water noise).
+
+## Training (5 hrs/week total)
+
+- **Steps: 8–10K/day, non-negotiable.** The most underrated fat-loss tool in existence. Calls = walking calls.
+- **Strength 3×/week (45 min):** this is what builds "the look" and protects hair-feeding muscle. Beginner: machines + dumbbells full-body — squat/leg press, romanian deadlift, lat pulldown, chest press, shoulder press, plank. Add weight or a rep every session (progressive overload — that's the entire science).
+  - Free programs/tutorials: **Jeff Nippard** and **Jeremy Ethier** (YouTube) for form; **FitTuber** for Indian-vegetarian nutrition.
+- **1 fun cardio/week:** dance workout, badminton, long walk with your podcast backlog. Joy makes it stick.
+- Gym anxiety at 90 kg is real: go at off-peak, headphones on, program on paper. Nobody is watching; everyone is busy with their own insecurity.
+
+## Hair protocol (dense + silky, the boring truth)
+
+Hair responds to 4 things, in this order:
+1. **Nutrition:** the protein target above + ferritin >50 (from your lab test — low ferritin is the #1 cause of female hair thinning; supplement iron ONLY if the test says so, with doctor guidance) + vitamin D fixed.
+2. **No crash diet** — see top of file. Your loss rate is capped at 0.75 kg/week partly *for your hair*.
+3. **Mechanical care:** oil 2×/week (coconut/rosemary, 1 hr before wash — massage matters more than the oil brand) · sulfate-free shampoo 2–3×/wash-week · conditioner mid-length-to-ends every wash · cold-ish final rinse · **silk/satin pillowcase** (₹500, real effect on breakage) · minimal heat styling; air-dry 80% first · loose braid at night, never tight buns on wet hair.
+4. **If shedding persists after 3 months of the above + normal labs** → one dermatologist visit; ask about minoxidil 2–5% (the only OTC thing with real evidence). Skip the ₹3K "hair gummies" — they're marketing (you of all people can smell that).
+
+## Camera-ready extras (because 5M followers will be watching)
+
+- Posture: 5 min/day wall stands + face-the-camera practice — posture reads "sexy" on camera more than 10 kg does.
+- Skin: the weight-loss diet + water + sleep IS the skincare routine. Add only: cleanser, moisturizer, sunscreen daily (CeraVe/Minimalist/Dot & Key tier is plenty).
+- **Document everything:** weekly same-outfit-same-spot photo from Day 1. This is Pillar 2 content ("The Climb") AND the motivation archive. Transformation series in India routinely build 100K+ audiences on their own.
+
+## Milestones
+
+| Date | Base | Strong |
+|------|------|--------|
+| Nov 2026 | 84 kg | 82 kg |
+| Feb 2027 | 79 kg | 76 kg |
+| Jul 2027 | 72 kg | 65–68 kg |
+| Habit proof | 8K steps/day avg, 3 lifts/wk, protein hit 5 days/wk | same, 6 days/wk |
+
+---
+
+
+<!-- ===================== 04 · Mind & spirit ===================== -->
+
+# 04 · Mind & Spirit — higher energy, Dr. Joe practice, and killing the "I'm late" guilt
+
+## The straight talk on manifestation (from someone with no course to sell you)
+
+You asked me to "take the Dr. Joe manifestation technique and alter reality." Here's what I'll actually give you — the parts of Dr. Joe Dispenza's method that have real machinery behind them, stripped of the parts that are marketing:
+
+**What's real and why it works:**
+- **Mental rehearsal** (vividly imagining your future self acting) is used by Olympic athletes because rehearsed patterns fire more automatically under pressure. When you've "been" confident-on-camera 200 times in meditation, take 201 on real camera is easier.
+- **Elevated emotion + clear intention** re-aims your attention system (reticular activation): you literally start *noticing* openings — the job post, the collab DM, the idea — that were always there. People call that "the universe responding." It's your own filter changing. It still counts.
+- **Identity precedes behavior:** "I am someone who ships daily" produces different Tuesday choices than "I'm trying to be consistent." Meditation is identity rehearsal.
+- **State management:** breathwork + meditation demonstrably lower cortisol and improve focus/sleep — which *is* "higher energy being," biologically.
+
+**What I won't promise:** that visualizing a bungalow bends physics. It doesn't. But here's the thing — **it doesn't need to.** A Manasvi who meditates daily, feels wealthy-and-calm instead of anxious-and-behind, and then *does the reps in this repo* will outperform 99% of people. Dr. Joe's students who get results are the ones who also changed their actions. You'll be one of them. Believe as much as you like — I only require the practice.
+
+## The daily practice (25 min total)
+
+**Morning — 15 min "Future Manasvi" meditation (before phone, non-negotiable phone rule):**
+1. 4 min — slow breathing (4s in / 6s out), body scan, settle.
+2. 8 min — mental rehearsal: *one specific scene* from mid-2027, first person, sensory-rich (you, lean and strong, opening the offer email; you, on your renovated Mirzapur roof, family relaxed; you, reading a comment "didi aap meri wajah se…"). Rotate scenes weekly. Generate the *feeling* of it now — gratitude-in-advance. This emotional state is the point.
+3. 3 min — intention for today: "Who do I need to be for the next 16 hours? What's the ONE thing?"
+- Guided options if silence is hard: Dr. Joe's morning meditations (you have them / YouTube has samples), or any 15-min guided visualization on Insight Timer (free).
+
+**Evening — 5 min:** 3 gratitudes written (specific, tiny: "the dal was perfect") + 2-line journal: *what did I ship / what did I learn.* This trains your brain to register progress — the antidote to "I'm behind."
+
+**Weekly — 1 longer session (45 min, Sunday):** long meditation or walking meditation without headphones + the Sunday review from the habit tracker.
+
+**Spiritual life beyond the cushion** (the anti-"chindu-life" part): one thing weekly that puts you in *awe or community* — a temple visit if that's your flavor, a sunrise walk in Cubbon/Lalbagh, a poetry open mic (Bangalore: Atta Galatta, Urban Solace often host — this doubles as networking with *your* people and camera confidence), seva/volunteering once a month. Energy comes from meaning + biology (sleep, sun, movement, protein — see body file), not from intensity.
+
+## The guilt file — read whenever the "I'm late" voice starts
+
+You wrote: *"I always feel I am very late… I try to overcompensate for the fact that I wasted years."*
+
+**The evidence says otherwise. Look at the actual timeline:**
+- Took a drop → BHU degree → started working *the same year you graduated* (2021) → 5 companies in 4 years, each a level up → MBA *while working full-time* → first onsite role at a funded app → cut CAC 600→75 in your first year of paid marketing, a discipline you taught yourself. That's not a wasted-years résumé. That's a *fast* résumé wearing a guilt costume.
+- Ankur Warikoo started creating content at ~38. Raj Shamani's podcast blew up years after he started. Colonel-Sanders stories are clichés, but the Indian creator economy specifically is FULL of 30+ breakouts — because narration, depth, and life-experience age *well* on camera. At 27 you are, if anything, early to the version of the internet that's coming.
+- Your "settled" peers: they bought certainty at 25 and locked their ceiling with it. You kept your ceiling open and paid for it in comfort. That was the trade. This repo is you collecting on it.
+
+**The mechanics of the feeling (so you can catch it working on you):** comparison guilt is your brain measuring your *inside* against other people's *outside* (their highlight reel, your bloopers). It is not information about your worth; it's an attention bug. Patches:
+1. **Comparison fast:** mute (don't unfollow, just mute) every account that triggers "behind" feelings. 30 days. Your feed becomes: craft accounts, fitness, gaming/UA people, poetry. Your inputs are now curated like your diet.
+2. **Dead reckoning:** you may only compare yourself to Manasvi-of-90-days-ago. The habit tracker makes this comparison concrete and *winnable* every single week.
+3. **The overcompensation trap:** "I must do everything NOW to make up for lost time" → burnout → stopping → more guilt. That's your "I keep stopping" loop — it's not a discipline defect, it's a *pacing* defect. This entire plan is deliberately paced (90-day sprints, minimum-viable days) to break it.
+4. **Reframe, once, in writing:** you didn't waste years. You collected: hospitality (people-reading), e-commerce ops (systems), cold outreach (rejection immunity), edtech social (scale), performance marketing (money math), poetry (voice). *That stack is the niche.* Nobody "on time" has it.
+
+**When the pressure of "writing to support family" freezes you:** the family is supported by the *system* (job + freelance + content machine), not by any single reel or any single line you write. No individual piece of writing carries the rent. Write badly on purpose for 10 minutes when frozen — the freeze is perfectionism wearing a responsibility mask.
+
+**And the "I am boring" thing — last time, in writing:** you are a woman from Mirzapur documenting a 12-month rebuild of her body, money, career, and mind, alone in a big city, in a poet's Hindi. If you saw that account, you would follow it today. Be the person you'd follow. That's the entire spiritual assignment.
+
+---
+
+
+<!-- ===================== 05 · Money map ===================== -->
+
+# 05 · Money Map — debt → ₹40L renovation → the ₹5Cr question → bungalow & 8-seater
+
+## Where the money actually comes from (no fantasy column)
+
+Four income lanes, stacked. Every lane is already seeded by the other files:
+
+| Lane | Now → mid-2027 (Base) | (Strong) |
+|------|------------------------|----------|
+| 1. Salary (career file) | ₹15–25 LPA | ₹30–45 LPA |
+| 2. Freelance (script packs → retainers) | ₹3–6L/yr | ₹8–15L/yr |
+| 3. Creator income (content file ladder) | ₹1–4L/yr | ₹6–25L/yr |
+| 4. Investments (starts small, matters by 2029) | ₹2–4L corpus | ₹6–10L corpus |
+| **Total** | **₹19–35L/yr** | **₹45–85L/yr** |
+
+**The ₹5Cr-by-mid-2027 answer, straight:** ₹5Cr/year via brand collabs is top-100-Indian-creator economics — multi-million engaged followers, agency representation, 4–6 premium deals a month, a product line. It exists; it is the Outlier column; it cannot be planned into a 12-month budget from zero followers, and I won't insult you by pretending otherwise. What CAN be planned: crossing ₹40–85L total income by mid-2027 (Strong), which funds the renovation AND puts you on the trajectory where the ₹5Cr conversation happens in 2028–29 *if* the content engine hits Outlier. We spend from the plan, we dream from the vision board. Both, fully.
+
+## Step 0 — THIS WEEK: the debt protocol
+
+You're in debt with ₹0 saved. Nothing in this file works until this is structured. One evening:
+
+1. **List every debt** (amount, interest rate, EMI) in one sheet. Credit card first — Indian card interest is 36–42%/yr, it is a house fire.
+2. **Avalanche:** minimums on everything; every spare rupee to the highest-interest debt. If a personal loan at ~11–14% can consolidate 40% card debt, do it (only through your bank, no app loans, ever).
+3. **Freeze:** no new EMIs, no BNPL, no card swipes that can't be cleared same month. 12 months.
+4. **Auto-split salary on payday (pay yourself first):** 55–60% living · 25–30% debt kill · 10% "future fund" (even ₹2K/month — the habit matters before the amount) · 5% guilt-free (poetry books, one nice coffee — a plan with zero joy gets abandoned).
+5. Track in the money log habit (2 min/day, see habit tracker).
+
+**Sequence, strictly:** debt zero → ₹1.5L emergency fund (2 months expenses, FD/liquid fund) → then renovation saving + index SIP (any Nifty 50 index fund, auto-debit). Read *Psychology of Money* + *Make Epic Money* from the reading list — that's your "financial mismanagement" education, 500 total pages.
+
+## The ₹40L Mirzapur renovation — phased, not fantasized
+
+A ₹40L lump by mid-2027 sits in the Strong/Outlier column. Homes, though, are renovated in phases everywhere in India — and a phased renovation is *better content* than a finished one (renovation/UP-home-transformation content is a massive genre — Pillar 2 gold: "Mirzapur wala ghar, episode 1").
+
+| Phase | What | Cost | Funded by |
+|-------|------|------|-----------|
+| 0 — Q4 2026 | Detailed BOQ with a local contractor + structural priorities | ₹0–20K | Salary |
+| 1 — Mid/late 2027 | Structural + waterproofing + bathrooms + kitchen (the "parents' comfort" core) | ₹8–12L | Base-scenario savings + freelance |
+| 2 — 2028 | Flooring, façade, paint, furniture | ₹10–15L | New-role salary + creator income |
+| 3 — 2028–29 | The beautiful extras | ₹10–15L | Strong/Outlier income |
+
+**Rule: no loan against hoped-for creator income.** If Outlier hits early, collapse the phases. If Base, phase 1 still happens and your parents still get the comfortable core by end-2027. Either way Mirzapur sees progress — which is what the guilt actually wants.
+
+## Bungalow + premium 8-seater by 2028 — the gates
+
+₹1.5–3Cr of assets. Dr. Joe scene for the morning meditation: absolutely — you on that roof, keys in hand, family in the car. Purchase decision: gated by math, not by feeling:
+
+- **Car gate:** buy the ₹30–60L 8-seater when its price ≤ 20% of liquid net worth *or* stable annual income ≥ 2× its price. Until then, rent an Innova for family trips — same memory, ₹8K, zero EMI chain.
+- **House gate:** EMI ≤ 35% of *stable* (non-creator) income, after renovation phases 1–2 are done. Realistic Strong-scenario window: down-payment-ready 2028, purchase 2028–29.
+- These gates aren't me shrinking your dream — they're me protecting it. The #1 killer of rising creators/professionals is fixed costs bought at peak optimism.
+
+## Side business + "attracting influential network"
+
+**The business (already seeded in the career file):** freelance script packs → by Q2 2027, if demand > your hours: raise prices → productize (₹15–25K "30 tested hooks" packs, retainers ₹40–75K/mo) → subcontract one junior writer at 40% → you now own a tiny **performance-creative studio for apps & gaming**. That's the honest, high-probability version of "side business," built from a skill you demonstrably have (CAC 600→75).
+
+**The network (manifestation, operationalized):** influential people aren't attracted by wanting — they're attracted by *artifacts*. Your teardowns, case studies, and The Climb series ARE the magnet; every post is a networking event running while you sleep. Mechanics: 5 genuine comments/day on target people's posts (UA leads, creators, gaming founders) → warm DMs with your relevant artifact → IGDC in November in person → poetry open mics in Bangalore for your creative tribe. Visualize the room in the morning meditation; then post the artifact that gets you invited into it.
+
+---
+
+
+<!-- ===================== 06 · English & Spanish ===================== -->
+
+# 06 · English to top band + one new language
+
+## Part 1 — English: IELTS-top-band level (target Band 8.0)
+
+**One honest check first:** IELTS the *exam* (₹18K) is only worth booking if a concrete application (visa, foreign university, an employer that asks) needs the certificate. IELTS the *skill level* — Band 8 English — is worth everything for you regardless: global remote interviews, international clients, and bilingual content all run on it. So: train to Band 8 now; book the exam in Feb 2027 only if a real application exists. Don't buy a certificate to frame.
+
+**Your realistic arc:** you already work in English daily. Current level is likely 6.5–7.0 conversational. 7.5 is very achievable by early 2027; 8.0 is the stretch — the gap is precision (grammar slips, articles, spelling under time) and *structured* speaking/writing, not vocabulary.
+
+### Daily drills (20 min, embedded in the habit tracker)
+- **10 min speaking:** record yourself answering one IELTS Part 2 cue card ("describe a person who influenced you…") on your phone. Listen back. Cringe. Improve. This doubles as camera/voice training for content — same muscle, two goals.
+- **10 min writing:** one paragraph in *formal register* (your casual register is already strong). Alternate: opinion paragraph / describe-a-chart. Get it critiqued by AI immediately — you have Claude; use it as a ruthless examiner: "Grade this as an IELTS examiner, band + 3 specific fixes."
+
+### The 8-week sprint (Feb–Mar 2027, slotted in the career calendar)
+| Weeks | Focus | Resource |
+|-------|-------|----------|
+| 1–2 | Format + diagnostics: one full mock, find your weak paper | Cambridge IELTS 17 & 18 (authentic past papers — the only practice books worth buying) |
+| 3–4 | Writing Task 2 templates + Task 1 | IELTS Liz — https://ieltsliz.com (best free site, period) |
+| 5–6 | Speaking fluency + Listening speed | IELTS Advantage — https://www.ieltsadvantage.com · E2 IELTS (YouTube) |
+| 7 | Reading timing drills (20 min/passage, strict) | Cambridge books again |
+| 8 | 2 full timed mocks + review | Free official prep: https://takeielts.britishcouncil.org/take-ielts/prepare |
+
+Band-8 killers to drill specifically: articles (a/the — Hindi speakers' #1 leak), subject-verb agreement under speed, spelling in Listening, and *answering the actual question* in Writing Task 2.
+
+## Part 2 — The new language: **Spanish** (decided, with reasons)
+
+Why Spanish over the alternatives for *your* goals:
+- **Reach:** ~600M speakers; the second-biggest content market on Earth. A Hindi creator who can drop Spanish hooks/subtitles has a real 2028 expansion lane (your 5M math loves a second market).
+- **Speed:** for an English speaker it's the fastest major language (phonetic spelling, familiar script) — you can hit conversational A2–B1 in a year at 20 min/day. Japanese/Korean (the gaming-romantic picks) cost 4× the hours for the same level; wrong trade while the career sprint is on.
+- **Career:** LatAm is a huge mobile-gaming UA market — "creative strategist with Hindi + English + Spanish market sense" is a genuinely rare line on a resume.
+
+### The stack (20 min/day)
+| Tool | Use | Cost |
+|------|-----|------|
+| **Language Transfer — Complete Spanish** — https://www.languagetransfer.org | THE core. 90 audio lessons that teach you to *think* in Spanish. Do one lesson/day, start here. | Free |
+| **Dreaming Spanish** (YouTube/site) — https://www.dreamingspanish.com | Comprehensible input videos; watch 1/day from month 2 | Free tier |
+| Duolingo | 5-min daily streak glue (it's a habit anchor, not a teacher) | Free |
+| SpanishDict — https://www.spanishdict.com | Dictionary + conjugation drills | Free |
+| italki — https://www.italki.com | 1 conversation lesson/week from month 4 (~₹600–900/lesson) | Paid, later |
+
+### Milestones
+- **Oct 2026:** Language Transfer done once; can introduce yourself, order, ask.
+- **Jan 2027:** A2 — survive a slow conversation; understand Dreaming Spanish intermediate.
+- **Jul 2027:** B1 conversational — hold a 15-min conversation with your italki tutor; post your first reel with Spanish subtitles (content moment: "UP girl speaks Spanish" is a hook that writes itself).
+
+**Sequencing note (protecting you from yourself):** Spanish is 20 min/day *max* until the job switch lands. The IELTS sprint (Feb–Mar) pauses Spanish entirely. One language sprint at a time; the tracker enforces it.
+
+---
+
+
+<!-- ===================== 07 · Books & power skill ===================== -->
+
+# 07 · 10 Books in 5 Months + the One More Power Skill
+
+## The reading system (Aug–Dec 2026)
+
+10 books / 150 days = 2 books a month = **~25 pages a day**. That's 30–35 minutes. It's in the habit tracker as a daily line. Rules:
+
+- Reading slot: 30 min before sleep (replaces the last scroll of the night — trade 1:1, no extra time needed) or audiobook during your 8K steps (Audible/Storytel — audio counts, snobs are wrong).
+- Every book ends with a **1-reel review in Hindi** ("is kitaab ne mera dimaag khola…") — 10 free content pieces, and teaching = retention.
+- Falling behind? Skim the middle-third of any business book guilt-free. Authors pad. Finish and move.
+
+## The 10, in this exact order (each one is doing a job for another goal)
+
+| # | Month | Book | The job it does |
+|---|-------|------|-----------------|
+| 1 | Aug | **Atomic Habits** — James Clear | Fixes "I keep stopping" before anything else starts. Read ch. on environment design twice. |
+| 2 | Aug | **The Psychology of Money** — Morgan Housel | Your "financial mismanagement" cure, part 1. Pairs with the debt protocol week. |
+| 3 | Sep | **Storyworthy** — Matthew Dicks | Rocket fuel for the narration niche. Do his "Homework for Life" exercise — it will feed your reels forever. |
+| 4 | Sep | **Contagious** — Jonah Berger | The actual science of why things go viral. You'll use it weekly in the content engine. |
+| 5 | Oct | **Deep Work** — Cal Newport | Protects the 90-min content block from your phone. |
+| 6 | Oct | **Breaking the Habit of Being Yourself** — Dr. Joe Dispenza | Your Dr. Joe anchor — read it *as* the manual for the morning practice in file 04. |
+| 7 | Nov | **Can't Hurt Me** — David Goggins | Fuel for the hardest gym months (Nov–Dec plateau season). Guilt → fuel conversion manual. |
+| 8 | Nov | **The Almanack of Naval Ravikant** (free PDF at https://www.navalmanack.com) | Leverage, equity, "productize yourself" — the intellectual base of your side business. |
+| 9 | Dec | **Steal Like an Artist** — Austin Kleon | 1-day read. Permission slip for format-cloning without soul-stealing. |
+| 10 | Dec | **Make Epic Money** — Ankur Warikoo | Financial cure part 2, in Indian context, by the living proof that a late-starting Indian professional can become a top creator. Ends your year on exactly the right note. |
+
+Total cost ~₹3–4K (or ~₹1K used/Kindle deals). It's in the budget's guilt-free 5%.
+
+## The "one more powerful skill" — decided: **AI-Directed Creative Production**
+
+You asked for one more powerful skill. Not another certificate — the skill that multiplies every other file in this repo:
+
+**Definition:** the ability to run a one-woman content/ad studio by directing AI — scripts at volume (you already do this with your Claude skills), voice/video/image generation, editing pipelines, and analytics — producing what used to take a 5-person team.
+
+Why this one:
+1. It's the exact answer to your "will AI replace writers?" fear — directors don't get replaced by their instruments.
+2. It's the highest-paid *new* skill in your field: "creative strategist who ships 30 tested variants/week solo" is what gaming studios are desperately hiring for (career file, month 5).
+3. It scales the content engine (4 reels/wk without burnout) AND the side business (script packs produced in hours).
+
+**How it's learned (already slotted, no extra calendar load):** Month 5 of the career calendar (Dec 2026) is its formal sprint — Anthropic's free courses (https://anthropic.skilljar.com), DeepLearning.AI short courses (https://www.deeplearning.ai/short-courses/), plus the pipeline-documentation project. Everything before December is unstructured reps: every reel script, every freelance pack, every teardown — draft with AI, elevate with your voice, log what worked.
+
+**Proof-of-mastery (Jul 2027):** a public artifact — "How I run a one-woman studio: my full AI pipeline" — that doubles as your best-ever job application and a viral LinkedIn post. The skill exists when the artifact exists.
+
+---
+
+
+<!-- ===================== 08 · Habit system ===================== -->
+
+# 08 · The Habit System — a disciplined life that survives bad weeks
+
+**Design principle:** you told me you keep stopping. So this system is built for the *stopping*, not for the perfect weeks. Discipline isn't intensity — it's re-starting fast, forever.
+
+## The 8 daily lines (tracked in habit-tracker.csv)
+
+| # | Habit | Full version | Minimum-viable version (bad days) |
+|---|-------|--------------|-----------------------------------|
+| 1 | Sleep | In bed 11 pm, up 6 am | Screens off by 11:30 |
+| 2 | Move | Gym (M/W/F) or 8K steps | 15-min walk |
+| 3 | Meditate | 15-min Future-Manasvi practice (file 04) | 10 slow breaths before phone |
+| 4 | Content | 60–90 min block per weekly machine (file 02) | Write 3 hooks in Notes app |
+| 5 | Learn | 20 min — month's career-calendar topic | Read one article from the month's source |
+| 6 | Read | 25 pages (file 07) | 5 pages |
+| 7 | Language | 20 min Spanish + 20 min English drills | 1 Duolingo lesson + 1 recorded sentence |
+| 8 | Money | 2-min expense log + 2-line journal | Log expenses only |
+
+**Scoring:** each line = 1 point; minimum-viable counts as a FULL point (this is the trick — the system rewards showing up, so you never face the "all or nothing" cliff that used to make you quit). 6+/day = green day. Target: 5 green days/week. NOT 7. Two imperfect days are budgeted *by design* — the plan expects your bad days, so bad days can't break the plan.
+
+## The three laws
+
+1. **Never miss twice.** Any habit at 0 yesterday gets its minimum-viable version done *first* today, before anything else.
+2. **The 10-minute rule.** Resistance? Do 10 minutes, permission to stop after. (You'll finish 80% of the time; the other 20% still scored the point.)
+3. **Environment beats willpower** (Atomic Habits, ch. 6 — your August read): gym bag packed at night by the door · phone charges *outside* arm's reach, alarm across the room · tripod stays standing in filming corner · book on the pillow every morning · junk food simply not in the house (you can't eat what isn't there) · Instagram logged out on laptop; posting via scheduler.
+
+## The Sunday Review (30 min, the keystone — if you keep ONE ritual, keep this)
+
+1. Fill the week's tracker row totals; compute green days.
+2. Content metrics: reels shipped, hook rates, follows (file 02's Friday numbers).
+3. Body: weekly weight average + workouts done.
+4. Money: expenses vs plan, debt balance update (watching it drop is genuinely addictive).
+5. Write 3 lines: *What worked? What broke? ONE change for next week?* (One. Not five. Changing five things is how plans die.)
+6. Load next week: 10 content hooks listed, gym days in calendar, one thing to look forward to.
+
+## Streak insurance (for the week life explodes — it will, ~3 times this year)
+
+Deadline crunch / period from hell / family emergency / just done with everything → declare a **Maintenance Week** in the tracker (write "MW" in Notes column). Only 4 lines required: Sleep, minimum Move, minimum Meditate, Money log. Everything else legally paused, zero guilt, zero "I ruined it." Maximum 1 MW per month. A declared retreat is discipline; a silent collapse is the old pattern. This single rule is the difference between "I keep stopping" and "I paused twice and still shipped 250 reels."
+
+## Quarterly (with the 90-day content sprints)
+
+- Re-read your own README + this file (you wrote these goals; re-reading is re-signing).
+- One full rest weekend. No content, no learning. Recovery is part of the program, not a betrayal of it.
+- Re-take progress photos, re-run the numbers, adjust ONE system.
+
+---
+
+## PART 4: THE 12-MONTH UPSKILL CALENDAR (table)
+
+| Month | Theme | Learn (skills) | Resources (links) | Build (proof-of-work) | Network / Apply | Checkpoint |
+|---|---|---|---|---|---|---|
+| Aug 2026 | Speak the language of UA | CAC, CPI, ROAS, LTV, D1/D7/D30 retention, payback | https://mobiledevmemo.com · https://www.appsflyer.com/glossary/ · https://www.facebookblueprint.com | Resume + LinkedIn rewrite around positioning; CAC 600-to-75 case study #1 | Change LinkedIn headline; publish case study as post | Case study #1 live; can define every UA metric cold |
+| Sep 2026 | Understand the gaming business | F2P economics, IAP vs ad monetization, genres, hybridcasual | https://www.deconstructoroffun.com · https://newsletter.gamediscover.co · Two & a Half Gamers podcast · https://www.facebook.com/ads/library | Teardown #1 and #2: creative strategy of a top-grossing game (LinkedIn + reel) | Follow/comment on 20 UA & gaming people | 2 teardowns live; played 5 top-grossing games seriously |
+| Oct 2026 | Creative strategy craft | Hooks, ad formulas, UGC frameworks, creative testing | https://marketingexamples.com · https://www.verygoodcopy.com · https://cxl.com/blog/ · https://ads.tiktok.com/business/creativecenter | Spec-ad portfolio: 6 scripted ads for 2 games you don't work for; produce 2 in CapCut | Portfolio site live (Notion/Carrd) | Portfolio live with 2 case studies + 6 spec ads |
+| Nov 2026 | Data literacy | SQL basics, cohorts, retention curves, dashboards | https://sqlbolt.com · https://mode.com/sql-tutorial/ · https://amplitude.com/books · https://www.gameanalytics.com/blog | Creative-performance dashboard of your own FRND creatives; case study #3 | IGDC Hyderabad (https://indiagdc.com) - attend if possible | Can write SELECT/JOIN/GROUP BY; read a retention curve |
+| Dec 2026 | AI-directed creative production | Prompt libraries, batch script generation, AI video/image variants | https://anthropic.skilljar.com · https://www.deeplearning.ai/short-courses/ | Document your pipeline: 30 tested ad scripts a week with AI (sanitized public version) | List 10 target companies + named hiring managers | Pipeline doc published; 10-book goal completes this month |
+| Jan 2027 | Applications open | Job-search ops; tailoring; outreach | https://hitmarker.net · https://www.workwithindies.com · https://remotive.com · https://weworkremotely.com · https://wellfound.com | Tailored applications; teardown of each target company's ads | 8 applications/week; 5 warm DMs/week to UA people | 30+ applications out; 3+ conversations started |
+| Feb 2027 | Interview machine (+ IELTS sprint wk 1-4) | Portfolio walkthrough, 48h creative tests, metrics quiz; IELTS format | Cambridge IELTS 17-18 · https://ieltsliz.com · Mock interviews with AI daily | 48-hour creative-test template; STAR story bank (CAC story lead) | Continue 8 apps/week | 2+ interview loops in progress |
+| Mar 2027 | Negotiate (+ IELTS sprint wk 5-8) | Comp bands, BATNA, negotiation scripts | https://www.ieltsadvantage.com · E2 IELTS YouTube · https://takeielts.britishcouncil.org/take-ielts/prepare | Negotiation one-pager; book IELTS exam only if a concrete application needs it | Leverage FRND raise/counter as BATNA | Offer(s) in hand or pipeline refilled calmly |
+| Apr 2027 | Land + close | Offer evaluation (remote-ness; creative-testing volume you own) | Career file criteria | Close best offer; transition plan at FRND handled professionally | Thank-you notes; keep network warm | Role signed (Base scenario may extend to Q2 - normal) |
+| May 2027 | First 90 days | New studio's stack; over-index on shipped wins | Company internal docs + repeat resources as needed | One visible win shipped in first 60 days; document everything | Intro posts; meet every stakeholder | Manager-visible win #1 |
+| Jun 2027 | Stabilize + stack | Systematize freelance alongside new role | Money map file | Raise freelance prices; retainer template | 2 retainer clients max alongside job | Total income tracking vs Base/Strong scenarios |
+| Jul 2027 | Review + relevel | Gap analysis vs 70 LPA target band | All of the above | Public artifact: How I run a one-woman studio (AI pipeline) | IGDC 2027 planning; agency outreach for creator side | 12-month retro; set H2-2027 targets; celebrate properly |
+
+---
+
+## MY REQUEST TO GROK
+
+Please read everything above: my original message, Claude's replies, the summary of my files, and the full plan. Then:
+
+1. Tell me honestly what you would **keep**, what you would **change**, and anything important the plan **missed**.
+2. Where you disagree with Claude, for example on the 50 kg goal, the follower and income targets, or the gaming UA career path, explain why.
+3. Tell me the **3 things I should do this week** to start.
+
+My files are summarized in Part 2, so you don't need the originals.
