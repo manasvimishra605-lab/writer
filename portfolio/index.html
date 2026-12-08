@@ -1,0 +1,331 @@
+<title>Manasvi Mishra</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion-leaning work: a creative strategist's portfolio, confident and warm
+   IDEA a wall of reel covers: every project is a cover with its hook as the headline, opening into its own page
+   PICTURE a phone playing one of her own Hindi imagery lines, with the CAC 600 to 75 card shrinking beside it
+   COLOUR white ground, near-black ink, sindoor red leading, marigold support, peacock teal accent
+   TYPE Anton display + Hind text (Latin and Devanagari)
+   LAYOUT laptop: name and figures left, phone and result card right, work wall below; phone: name, phone, figures, wall */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121010);--ink:light-dark(#161313,#f5f0ea);--mut:light-dark(#5e5753,#bcb4ab);--line:light-dark(#e8e2dc,#2f2927);--soft:light-dark(#f7f2ec,#1d1816);--red:light-dark(#d4261d,#ff5a4b);--gold:#ffb81c;--teal:light-dark(#0d6e6a,#3bbdb3);--pink:light-dark(#ffd8d0,#4a2723);--pinkink:light-dark(#161313,#fff1ec);--tile-ink:light-dark(#161313,#2a2321)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hind,system-ui,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,4.4vw,52px)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) 12px max(5vw,16px,env(safe-area-inset-left,0px))}
+.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:400 22px/1 Anton,Impact,sans-serif;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:clamp(12px,2vw,26px);flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:600;font-size:16px}
+.top nav a:hover{color:var(--red)}
+.soc{display:flex;gap:6px}
+.soc a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink)}
+.soc a:hover{background:var(--ink);color:var(--bg)}
+.soc svg{width:18px;height:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;max-width:calc(1240px + 10vw);margin:0 auto}
+.role{font-weight:600;color:var(--red);margin:0 0 6px;font-size:18px}
+.hero h1{font-size:clamp(64px,9.5vw,132px);line-height:.95;letter-spacing:-.02em}
+.lede{font-size:19px;max-width:34em;margin:18px 0 26px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:2px solid var(--ink);padding-top:16px;margin-bottom:28px}
+.figs b{display:block;font:400 clamp(30px,3.4vw,44px)/1 Anton,Impact,sans-serif;white-space:nowrap}
+.figs span{display:block;font-size:14.5px;line-height:1.35;color:var(--mut);margin-top:6px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--red)}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.dark{background:#161313;border-color:#161313;color:#fff}
+.btn.line{background:transparent;border-color:#161313;color:#161313}
+.pic{position:relative;min-height:560px}
+.phone{position:absolute;right:6%;top:50%;transform:translateY(-50%) rotate(2deg);width:270px;height:540px;border:10px solid #161313;border-radius:42px;background:#161313;box-shadow:14px 14px 0 var(--gold)}
+.screen{position:absolute;inset:0;border-radius:32px;overflow:hidden;background:linear-gradient(#0f7a75,#083230);color:#fff}
+.segs{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:4px}
+.segs i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35)}
+.segs i.on{background:#fff}
+.waves{position:absolute;left:0;right:0;bottom:0;height:48%}
+.hook{position:absolute;left:18px;right:56px;top:27%;margin:0;font:700 23px/1.3 Hind,sans-serif;text-wrap:balance}
+.rail{position:absolute;right:12px;bottom:118px;display:grid;gap:16px}
+.rail svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2}
+.meta{position:absolute;left:16px;right:16px;top:28px;font-size:13.5px;line-height:1.35}
+.meta b{display:block;font-size:15px}
+.meta span{display:block;opacity:.88}
+.cac{position:absolute;left:0;bottom:6%;width:min(300px,64%);background:var(--bg);border:2px solid var(--ink);border-radius:16px;padding:14px 16px;box-shadow:8px 8px 0 var(--red)}
+.cac p{margin:0 0 10px;font-weight:600;font-size:15px;line-height:1.3}
+.cac .row{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;align-items:center;gap:10px;font-size:14px;margin:6px 0}
+.trk{height:14px;border-radius:7px;background:var(--soft)}
+.trk i{display:block;height:100%;border-radius:7px;background:var(--mut)}
+.trk i.after{width:12.5%;background:var(--red);animation:shrink 1.8s .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes shrink{from{width:100%}}
+.cac b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cac small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.wallhead{display:flex;justify-content:space-between;align-items:end;gap:16px 24px;flex-wrap:wrap;margin-bottom:24px}
+.wallhead p{margin:8px 0 0;color:var(--mut);max-width:36em}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 15px/1 Hind,sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{all:unset;box-sizing:border-box;aspect-ratio:4/5;border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;cursor:pointer;transition:transform .18s ease}
+.tile:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tile:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.tile .k{font-weight:600;font-size:14px;opacity:.9}
+.tile .cv{font:400 clamp(26px,2.5vw,38px)/1.02 Anton,Impact,sans-serif;letter-spacing:-.01em}
+.tile .cv.dev{font:700 clamp(24px,2.2vw,32px)/1.3 Hind,sans-serif;letter-spacing:0}
+.tile .sb{display:flex;justify-content:space-between;align-items:end;gap:10px;font-size:14.5px;line-height:1.3}
+.tile .sb i{font-style:normal;font-weight:700;white-space:nowrap;border-bottom:2px solid currentColor}
+.t-red{background:var(--red);color:#fff}
+.t-ink{background:var(--tile-ink);color:#fff}
+.t-gold{background:var(--gold);color:#161313}
+.t-teal{background:var(--teal);color:#fff}
+.t-pink{background:var(--pink);color:var(--pinkink)}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);max-width:calc(1240px + 10vw);margin:0 auto;background:var(--soft)}
+.about p{max-width:38em}
+.about h3{font-size:24px;margin:0 0 10px}
+.svc{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:8px}
+.svc li{padding:10px 14px;border-radius:12px;background:var(--bg);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:15px}
+.xp{list-style:none;padding:0;margin:24px 0 0;display:grid}
+.xp li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:8px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.xp time{font-weight:700;color:var(--red);white-space:nowrap}
+.xp h3{font:700 19px/1.3 Hind,sans-serif}
+.xp p{margin:2px 0 0;color:var(--mut)}
+.contact{background:var(--gold);color:#161313}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.contact p{max-width:34em;margin:12px 0 0;font-size:18px}
+.contact .note{font-size:15px;margin-top:10px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px;color:var(--mut);padding-block:22px calc(22px + env(safe-area-inset-bottom,0px))}
+.scrim{position:fixed;inset:0;background:rgba(10,8,8,.5);z-index:40}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:var(--bg);z-index:41;overflow-y:auto;padding:calc(20px + env(safe-area-inset-top,0px)) max(28px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) 28px;box-shadow:-10px 0 0 var(--gold)}
+.sheet .x{float:right;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Hind,sans-serif;cursor:pointer}
+.sheet .k{font-weight:700;color:var(--red);margin:10px 0 8px}
+.sheet h3{font-size:clamp(34px,5vw,46px);clear:both}
+.sheet .when{color:var(--mut);margin:12px 0 0}
+.sheet h4{font:700 15px/1.3 Hind,sans-serif;margin:24px 0 8px}
+.sheet ul{padding-left:20px;margin:0}
+.sheet li{margin:6px 0}
+.res{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--red);color:#fff}
+.res b{display:block;font:400 30px/1.05 Anton,Impact,sans-serif}
+.res p{margin:6px 0 0}
+.lines{margin-top:18px;padding:16px 20px;border-left:4px solid var(--gold);background:var(--soft);font-size:19px;font-weight:600;line-height:1.55}
+.lines p{margin:6px 0}
+.pairs{display:grid;gap:10px;margin-top:18px}
+.pairs div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px 14px;border-radius:12px;background:var(--soft)}
+.pairs span:first-child{color:var(--mut)}
+.pairs span:last-child{font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.hero,.about{grid-template-columns:minmax(0,1fr)}.pic{min-height:500px}.phone{right:auto;left:50%;transform:translate(-40%,-50%) rotate(2deg)}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:14px;border-radius:18px}.tile .k,.tile .sb{font-size:13px}.top nav{order:3;width:100%;justify-content:space-between}.figs{grid-template-columns:minmax(0,1fr)}.figs div{display:flex;gap:14px;align-items:baseline}.figs span{margin:0}.phone{width:236px;height:470px}.hook{font-size:20px}.cac{width:min(260px,74%);bottom:0}.xp li{grid-template-columns:minmax(0,1fr);gap:2px}.contact .wrap{grid-template-columns:minmax(0,1fr)}.pairs div{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trk i.after{animation:none}.tile{transition:none}}
+</style>
+
+<header class="top"><div class="bar">
+  <a class="logo" href="#top">Manasvi Mishra</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="soc">
+    <a href="https://www.instagram.com/itsme_vishra/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://open.spotify.com/show/3SJ4yvNvtp5JwaBHUaJ61z" aria-label="Podcast on Spotify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7-.7 10 .9M7.6 12.6c3-.8 5.8-.5 8.2.8M8.2 15.5c2.4-.6 4.5-.4 6.4.6"/></svg></a>
+  </div>
+</div></header>
+
+<main>
+<section class="band" id="top">
+  <div class="hero">
+    <div>
+      <p class="role">Performance creative strategist in Bangalore</p>
+      <h1>Manasvi<br>Mishra</h1>
+      <p class="lede">I write short-form ads, reels and narrated stories in Hindi and English for gaming and consumer apps. Four years of social, content and paid creative at FRND, PhysicsWallah and growing brands.</p>
+      <div class="figs">
+        <div><b>600→75</b><span>CAC on UAE campaigns at FRND, approx.</span></div>
+        <div><b>4+ yrs</b><span>Social, content and paid creative</span></div>
+        <div><b>5</b><span>Indian-language markets scripted for</span></div>
+      </div>
+      <div class="cta"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#contact">Work with me</a></div>
+    </div>
+    <div class="pic" aria-hidden="true">
+      <div class="phone"><div class="screen">
+        <div class="segs"><i class="on"></i><i></i><i></i></div>
+        <svg class="waves" viewBox="0 0 270 260" preserveAspectRatio="none">
+          <path d="M0 60 C45 40 90 80 135 60 S225 40 270 62 V260 H0Z" fill="#ffffff" fill-opacity=".10"/>
+          <path d="M0 110 C50 90 95 128 140 108 S230 92 270 112 V260 H0Z" fill="#ffffff" fill-opacity=".12"/>
+          <path d="M0 165 C40 150 100 182 150 162 S235 150 270 168 V260 H0Z" fill="#ffb81c" fill-opacity=".30"/>
+        </svg>
+        <p class="hook">Wo bas kisi nadi jaise bahe jaa raha tha, kyunki usne jeene ki umeed kho di thi.</p>
+        <div class="rail">
+          <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 17-3-7z"/></svg>
+        </div>
+        <div class="meta"><b>@itsme_vishra</b><span>Original audio · Manasvi Mishra</span></div>
+      </div></div>
+      <div class="cac">
+        <p>Cost per acquisition, UAE campaigns</p>
+        <div class="row"><span>Before</span><div class="trk"><i style="width:100%"></i></div><b>≈ 600</b></div>
+        <div class="row"><span>After</span><div class="trk"><i class="after"></i></div><b>≈ 75</b></div>
+        <small>FRND, 2025</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="wallhead">
+    <div><h2>Selected work</h2><p>Each cover opens the project: what I did, results where there are numbers, and links to the live posts.</p></div>
+    <div class="chips" role="group" aria-label="Filter work" id="chips"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band about" id="about">
+  <div>
+    <h2>About</h2>
+    <p>I grew up in Mirzapur, studied hospitality and tourism at Banaras Hindu University, and found my way into marketing through an e-commerce store in 2021. Since then I have written for an e-store, an export house, a wellness platform, PhysicsWallah and now FRND, where I write paid creatives for app growth in gaming and social. I finished an MBA in marketing along the way.</p>
+    <p>Outside work I write Hindi poetry and narrate short stories on Instagram and on my podcast. I build AI-assisted script pipelines, so a batch of ads starts from proven hooks and still ends in my own voice.</p>
+  </div>
+  <div>
+    <h3>What I do</h3>
+    <ul class="svc"><li>Performance ad scripts for apps</li><li>Short-form content and reels</li><li>Social media strategy and community</li><li>Hindi and English narration</li><li>AI-assisted creative pipelines</li></ul>
+    <h3>Toolkit</h3>
+    <div class="tags"><span>Canva</span><span>Video editing</span><span>Claude</span><span>Zoho CRM</span><span>Trello</span><span>Asana</span><span>Excel</span><span>Google Workspace</span><span>Microsoft Teams</span><span>Hindi</span><span>English</span></div>
+  </div>
+</section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ul class="xp">
+    <li><time>2025 – now</time><div><h3>Social &amp; Paid Content Manager, FRND</h3><p>Paid creatives and social for app installs in gaming and social networking. Bangalore.</p></div></li>
+    <li><time>2023 – 2025</time><div><h3>Associate, Social Media Marketing, PhysicsWallah</h3><p>Social content, scripts and campaign creatives for exam prep, PW Skills, FinanceWallah and Banking Wallah.</p></div></li>
+    <li><time>2022</time><div><h3>Virtual Assistant, Social Media &amp; Administration, AAYM</h3><p>Sessions, partnerships outreach and lead generation for a wellness platform.</p></div></li>
+    <li><time>2022</time><div><h3>Data Management &amp; Email Marketing Executive, Perfarmers Global</h3><p>Cold email campaigns and outreach to food importers and embassies.</p></div></li>
+    <li><time>2021 – 2022</time><div><h3>Social Media &amp; E-Store Management, WikiEagle</h3><p>Shopify orders and listings, customer and community replies, return tracking.</p></div></li>
+    <li><time>2023 – 2025</time><div><h3>MBA, Marketing &amp; HR, AKTU</h3><p>Completed while working full time.</p></div></li>
+    <li><time>2018 – 2021</time><div><h3>Bachelor’s, Hospitality &amp; Tourism Management, Banaras Hindu University</h3></div></li>
+  </ul>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Work with me</h2>
+    <p>Available for freelance ad scripts, short-form content and social strategy for apps and brands. The quickest way to reach me is a message on Instagram.</p>
+    <p class="note">Instagram: @itsme_vishra</p>
+  </div>
+  <div class="cta"><a class="btn dark" href="https://ig.me/m/itsme_vishra">Message me on Instagram</a><a class="btn line" href="https://open.spotify.com/show/3SJ4yvNvtp5JwaBHUaJ61z">Hear my podcast</a></div>
+</div></section>
+</main>
+
+<footer class="band foot"><span>© 2026 Manasvi Mishra, Bangalore</span><a href="#top">Back to top</a></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="st" hidden>
+  <button class="x" id="close" type="button">Close</button>
+  <div id="sheetBody"></div>
+</article>
+
+<script>
+{
+const FRND = "Social & Paid Content Manager, FRND";
+const P = [
+  {id:"frnd-cac",cat:"perf",tone:"red",kicker:"FRND · Performance",cover:"CAC 600 → 75",sub:"UAE app-install campaigns",
+   title:"Cutting acquisition cost on UAE campaigns",role:FRND,period:"Jul 2025 – now",
+   result:["600 → 75","Part of the work that brought cost per acquisition on UAE campaigns from about 600 to about 75."],
+   did:["Wrote short ad copies and meme concepts for paid creatives and social","Researched formats, then took ideas through to final output","Worked with agencies on ideation, approvals and delivery","Focused on install growth for the gaming and social-networking verticals"]},
+  {id:"frnd-scripts",cat:"perf",tone:"ink",kicker:"FRND · Script system",cover:"7 formats, 5 languages",sub:"Ad scripts that scale",
+   title:"A script system for seven ad formats",role:FRND,period:"2025 – now",
+   did:["Studied 35 winning creatives and turned them into repeatable formulas","Formats: memes, Instagram-notification ads, influencer, P2C, ragebait, billboard, and seasonal or payday","Adapted scripts for Hindi, Tamil, Telugu, Kannada and Malayalam audiences","Set up AI-assisted drafting so each batch starts from proven hooks and ends with a human voice pass"]},
+  {id:"frnd-social",cat:"social",tone:"gold",kicker:"FRND · Instagram",cover:"FRND on Instagram",sub:"Trend-led reels and posts",
+   title:"Reels and posts for FRND",role:FRND,period:"2025 – now",
+   did:["Managed social content and trend-based communication","Wrote short-form copy for engagement and app downloads"],
+   links:[["Reel 1","https://www.instagram.com/frndapp/reel/DT8OGjskgaU/"],["Reel 2","https://www.instagram.com/frndapp/reel/DT5T5nAjxh0/"],["Post 1","https://www.instagram.com/frndapp/p/DTsjGj6D_xZ/"],["Reel 3","https://www.instagram.com/frndapp/reel/DTaNQzwD6O9/"],["Post 2","https://www.instagram.com/frndapp/p/DSAt3wnEl8D/"],["Reel 4","https://www.instagram.com/frndapp/reel/DRtl_odjzgx/"],["Post 3","https://www.instagram.com/frndapp/p/DRcTnTMD7P0/"],["Post 4","https://www.instagram.com/frndapp/p/DRPj8g0kmUI/"]]},
+  {id:"physicswallah",cat:"social",tone:"teal",kicker:"PhysicsWallah · Social",cover:"Exam prep, made scrollable",sub:"2023 – 2025",
+   title:"Social media for PhysicsWallah",role:"Associate, Social Media Marketing, PhysicsWallah",period:"Feb 2023 – Jul 2025",
+   did:["Created social content for education and exam-preparation platforms","Wrote captions, posts, short-video scripts and campaign creatives","Worked with editors from brief to final delivery","Supported community managers with student communities, engagement and event promotion","Supported marketing for PW Skills, PW FinanceWallah, Banking Wallah and other verticals"]},
+  {id:"narrations",cat:"story",tone:"gold",kicker:"@itsme_vishra · Reels",cover:"Stories in my voice",sub:"Hindi narration",
+   title:"Narrated stories on Instagram",role:"Writer and narrator",period:"Ongoing",
+   did:["Write and voice short Hindi stories and write-ups as reels"],
+   links:[["Narration 1","https://www.instagram.com/itsme_vishra/reel/DTWNMbnk0kq/"],["Narration 2","https://www.instagram.com/itsme_vishra/reel/DTRXadQAY0h/"],["Narration 3","https://www.instagram.com/reel/DTL9nrtku6p/"],["Profile","https://www.instagram.com/itsme_vishra/"]]},
+  {id:"podcast",cat:"story",tone:"red",kicker:"Spotify · Podcast",cover:"The podcast",sub:"Episodes I write and narrate",
+   title:"My podcast",role:"Writer and host",period:"Ongoing",
+   did:["Episodes written and narrated by me"],
+   links:[["Listen on Spotify","https://open.spotify.com/show/3SJ4yvNvtp5JwaBHUaJ61z"]]},
+  {id:"poetry",cat:"story",tone:"pink",kicker:"Writing · Hindi poetry",cover:"अब शायद वो कभी नहीं आएगा",dev:true,sub:"Villanelle and limericks",
+   title:"Hindi poetry",role:"Writer",period:"Personal work",
+   did:["A villanelle-inspired Hindi poem built on two refrains","Limericks in Hindi and English, written for the last-line twist"],
+   lines:["अब शायद वो कभी नहीं आएगा,","मैं उसे कभी भूलना चाहता ही नहीं, ये उसे कौन समझाएगा?","क्या वो मुझे भूल जाएगा? मन यकीन कर पाता ही नहीं…","…चूहा मज़े में उसका मुआयना करने आ पड़ा, फिर क्या, बिल्ली ने खा ली दवा।"]},
+  {id:"imagery",cat:"story",tone:"ink",kicker:"Writing · Imagery",cover:"Wo darr ke maare thar thar kaanp raha tha",sub:"Plain lines into pictures",
+   title:"From plain lines to pictures",role:"Writing practice",period:"2025",
+   did:["Rewrote plain sentences as images a viewer can see, in English and Hinglish"],
+   pairs:[["He was angry.","He was all red in anger."],["Wo had se jyada dara hua tha.","Wo darr ke maare thar thar kaanp raha tha."],["Uski awaaz behad surili hai.","Agar uski awaaz koyal bhi sun leti to, sur chedhna band kar deti."],["Uski umar bahut choti thi.","Bas chand ghadi chal pai, itni hi umar thi uski."]]},
+  {id:"archetypes",cat:"brand",tone:"teal",kicker:"Brand strategy · Study",cover:"Apple is a hero. CRED is a jester.",sub:"12 archetypes, 53 cases",
+   title:"Brand archetypes, mapped",role:"Brand strategy study",period:"2025",
+   did:["Mapped 30 Indian and global companies to the 12 brand archetypes: Apple as hero and sage, CRED as jester, Amul as innocent and jester, Tata as creator and hero","Did the same for 23 characters from the Ramayana and Mahabharata: Krishna as magician and hero, Karna as hero and outlaw, Vidura as sage"]},
+  {id:"teardowns",cat:"brand",tone:"gold",kicker:"Brand strategy · Teardowns",cover:"Promise, picture, proof, push",sub:"PhysicsWallah and Paytm",
+   title:"Website teardowns: PhysicsWallah and Paytm",role:"Brand strategy study",period:"2025",
+   did:["Broke each landing page into promise, picture, proof and push (the call to action)","PhysicsWallah leads on affordability: “Bharat’s most trusted educational platform”, with a 90% scholarship as the picture","Paytm keeps an everyman promise, “pay anyone directly from your bank account”, with 21M+ users as proof","Wrote “I want X, I do Y, because of Z” audience insights for Parle-G and Maggi"]},
+  {id:"aaym",cat:"outreach",tone:"red",kicker:"AAYM · Partnerships",cover:"Doctors, yogis, publishers",sub:"Wellness outreach, 2022",
+   title:"Partnerships for a wellness platform",role:"Virtual Assistant, Social Media & Administration, AAYM",period:"Jun – Nov 2022",
+   did:["Coordinated online sessions and programme activities","Reached out to doctors, wellness professionals, publishing houses and yoga gurus for collaborations","Generated leads through LinkedIn outreach, cold email and lead scraping","Supported the founder with communication, coordination and documentation"]},
+  {id:"perfarmers",cat:"outreach",tone:"pink",kicker:"Perfarmers Global · Email",cover:"Cold email for food exports",sub:"Importers and embassies, 2022",
+   title:"Cold outreach for food exports",role:"Data Management & Email Marketing Executive, Perfarmers Global",period:"Mar – Aug 2022",
+   did:["Ran cold email campaigns to food-product importers for lead generation","Prepared marketing ideas and outreach material","Reached out to embassies for international trade communication","Sorted and managed port data sheets"]}
+];
+const CATS = [["all","All"],["perf","Performance ads"],["social","Social"],["story","Storytelling"],["brand","Brand thinking"],["outreach","Outreach"]];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const grid = document.getElementById("grid"), chips = document.getElementById("chips");
+const sheet = document.getElementById("sheet"), scrim = document.getElementById("scrim"), body = document.getElementById("sheetBody"), closeBtn = document.getElementById("close");
+
+grid.innerHTML = P.map(p => `<button class="tile t-${p.tone}" type="button" data-id="${p.id}" data-cat="${p.cat}" aria-label="${esc(p.title)}">
+  <span class="k">${esc(p.kicker)}</span>
+  <span class="cv${p.dev ? " dev" : ""}"${p.dev ? ' lang="hi"' : ""}>${esc(p.cover)}</span>
+  <span class="sb"><span>${esc(p.sub)}</span><i>Open</i></span></button>`).join("");
+chips.innerHTML = CATS.map(([k, t], i) => `<button class="chip" type="button" data-cat="${k}" aria-pressed="${i === 0}">${t}</button>`).join("");
+
+chips.addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+  grid.querySelectorAll(".tile").forEach(t => { t.hidden = b.dataset.cat !== "all" && t.dataset.cat !== b.dataset.cat; });
+});
+grid.addEventListener("click", e => { const t = e.target.closest(".tile"); if (t) location.hash = t.dataset.id; });
+
+let lastTile = null;
+function render(p) {
+  const list = a => `<ul>${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  body.innerHTML = `<p class="k">${esc(p.kicker)}</p><h3 id="st">${esc(p.title)}</h3>
+    <p class="when">${esc(p.role)}<br>${esc(p.period)}</p>
+    ${p.result ? `<div class="res"><b>${esc(p.result[0])}</b><p>${esc(p.result[1])}</p></div>` : ""}
+    ${p.lines ? `<div class="lines" lang="hi">${p.lines.map(l => `<p>${esc(l)}</p>`).join("")}</div>` : ""}
+    ${p.pairs ? `<div class="pairs">${p.pairs.map(([a, b]) => `<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join("")}</div>` : ""}
+    <h4>What I did</h4>${list(p.did)}
+    ${p.links ? `<h4>See it</h4><div class="links">${p.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join("")}</div>` : ""}`;
+}
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const p = P.find(x => x.id === id);
+  if (p) {
+    render(p);
+    lastTile = grid.querySelector(`[data-id="${p.id}"]`);
+    sheet.hidden = false; scrim.hidden = false; document.body.classList.add("lock");
+    sheet.scrollTop = 0; closeBtn.focus();
+  } else if (!sheet.hidden) {
+    sheet.hidden = true; scrim.hidden = true; document.body.classList.remove("lock");
+    if (lastTile) lastTile.focus();
+  }
+}
+function close() { if (P.some(x => "#" + x.id === location.hash)) location.hash = "work"; else route(); }
+closeBtn.addEventListener("click", close);
+scrim.addEventListener("click", close);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !sheet.hidden) close(); });
+window.addEventListener("hashchange", route);
+route();
+}
+</script>
