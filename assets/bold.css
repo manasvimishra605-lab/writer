@@ -164,3 +164,13 @@ body{font:16px/1.5 var(--sans);overflow-x:clip;background:var(--bg)}a{color:inhe
 .bar:nth-child(even) .bt i{background:var(--acc2)}
 .bar.in .bt i,.no-js .bt i{width:var(--w)}
 @media(max-width:600px){.bar{grid-template-columns:96px 1fr 64px;gap:10px}.bl{font-size:19px}.bar b{font-size:22px}}
+/* how / testimonials / offers */
+.how,.tms,.offers{padding:110px var(--gut) 0}.how .stats{padding:30px 0 0}
+.tmg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:30px}
+.tm{margin:0;background:var(--card);border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.tm blockquote{margin:0;font:600 20px/1.4 var(--sans)}.tm figcaption b{display:block;font-weight:700}.tm figcaption span{color:var(--mut);font-size:14px}
+.ofg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.of{background:var(--card);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;border:2px solid transparent;transition:border-color .3s}
+.of:hover{border-color:var(--acc)}.of .tag{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}[data-theme="masala"] .of .tag{color:var(--acc2)}
+.of h3{margin:0;font:400 clamp(2rem,3.2vw,2.8rem)/1 var(--disp);text-transform:uppercase}.of p{margin:0;font-size:16px;line-height:1.5;flex:1}.of .btn{align-self:flex-start}
+@media(max-width:900px){.ofg{grid-template-columns:1fr}}

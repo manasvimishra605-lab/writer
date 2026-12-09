@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://manasvimishra605-lab.github.io/writer/india/sitemap.xml
