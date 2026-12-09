@@ -3,7 +3,7 @@
 # Manasvi Mishra
 **Performance Creative Strategist & Content Lead** · consumer apps, games, D2C
 
-I run the team that writes, briefs and ships performance ads: static, UGC, playable and AI video, in English and 10 Indian languages.
+I run the team that writes, briefs and ships performance ads: static, UGC, playable and AI video, across 11 languages.
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@ I run the team that writes, briefs and ships performance ads: static, UGC, playa
 **Case studies:** [PlayChat](https://manasvimishra605-lab.github.io/writer/work/playchat/) · [FRND International](https://manasvimishra605-lab.github.io/writer/work/frnd-international/) · [AI Studio](https://manasvimishra605-lab.github.io/writer/work/ai-studio/) · [FRND India](https://manasvimishra605-lab.github.io/writer/india/work/frnd/) · [AI Kahaniyaan](https://manasvimishra605-lab.github.io/writer/india/work/ai-kahaniyaan/)
 
 ### What I do
-`Creative strategy` `Hook & script writing` `UGC & creator ads` `Playable ads` `AI video ads` `Regional-language ads` `Meta / Google / TikTok testing` `Team lead (20–25)`
+`Creative strategy` `Hook & script writing` `UGC & creator ads` `Playable ads` `AI video ads` `Regional-language ads` `Paid social testing` `Team lead (20–25)`
 
 ### Work with me
 Audit → hook sprint (20–40 hooks) → one-variable tests → scale winners into every market.
