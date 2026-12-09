@@ -153,3 +153,14 @@ body{font:16px/1.5 var(--sans);overflow-x:clip;background:var(--bg)}a{color:inhe
 .js .tile,.js .case{opacity:0;transform:translateY(50px) scale(.97);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .js .tile.in,.js .case.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important}.js [data-reveal],.js .tile,.js .case{opacity:1;transform:none}@view-transition{navigation:none}}
+/* content tracker bars */
+.tracker{padding:110px var(--gut) 0}.trk-sum{font-size:18px;max-width:38ch}.trk-sum b{font:400 2.6rem/1 var(--disp);color:var(--acc);margin-right:6px}
+[data-theme="masala"] .trk-sum b{color:var(--acc2)}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 90px;align-items:center;gap:16px;font-weight:700}
+.bl{font:400 26px/1 var(--disp);text-transform:uppercase}.bar b{font:400 30px/1 var(--disp);text-align:right}
+.bt{height:34px;border-radius:999px;background:var(--card);overflow:hidden}
+.bt i{display:block;height:100%;width:0;background:var(--acc);border-radius:999px;transition:width 1.4s var(--ease)}
+.bar:nth-child(even) .bt i{background:var(--acc2)}
+.bar.in .bt i,.no-js .bt i{width:var(--w)}
+@media(max-width:600px){.bar{grid-template-columns:96px 1fr 64px;gap:10px}.bl{font-size:19px}.bar b{font-size:22px}}
