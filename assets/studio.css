@@ -201,3 +201,56 @@ transform:translateX(-50%) rotate(calc(var(--i) * 11deg)) translateY(calc(var(--
 @media(max-width:520px){.fc{transform:translateX(calc(-50% + var(--i) * 48%)) rotate(calc(var(--i) * 7deg)) translateY(calc(var(--a) * 18px))}}
 .crow>*{min-width:0}.ct{overflow-wrap:anywhere}@media(max-width:860px){.ct{font-size:1.4rem}}
 .fc.f3,.fc.f4{align-items:flex-end;text-align:right}
+
+/* ===== palettes: bold (global: black / lime / pink) and masala (India: cream / saffron / rani) ===== */
+:root[data-theme=bold]{--cream:#050505;--cream2:#0c0c0c;--ink:#f4f1ea;--ink2:#141414;--gold:#c6ff3d;--gold2:#c6ff3d;--pink:#ff4fd8;--mut:#9a958c;--mut-d:#9a958c;--line:#222}
+[data-theme=bold] body{background:#050505;color:#f4f1ea}
+[data-theme=bold] .dark{background:#111;color:#f4f1ea}
+[data-theme=bold] .topo{color:#f4f1ea;opacity:.06}[data-theme=bold] .dark .topo{color:#c6ff3d;opacity:.09}
+[data-theme=bold] .h .se{color:#c6ff3d}[data-theme=bold] .dark .h .se{color:#ff4fd8}
+[data-theme=bold] .btn.gold,[data-theme=bold] .ar,[data-theme=bold] .lbx .x,[data-theme=bold] .lbx .nv{color:#050505}[data-theme=bold] .btn.gold:hover{background:#d4ff6a}
+[data-theme=bold] .btn.light{background:#f4f1ea;color:#050505}
+[data-theme=bold] .logo{background:#c6ff3d;color:#050505}
+[data-theme=bold] .menu{background:#050505;color:#f4f1ea}[data-theme=bold] .menu nav a:nth-child(even){color:#ff4fd8}
+[data-theme=bold] .drop{background:#ff4fd8;color:#050505}[data-theme=bold] .drop .kick{color:#050505}
+[data-theme=bold] .hp,[data-theme=bold] .spm,[data-theme=bold] .cm{border-color:#1d1d1d}
+[data-theme=bold] .ph{background:#111}[data-theme=bold] .res{color:#f4f1ea}
+[data-theme=bold] .bt{background:#161616;border-color:#262626}[data-theme=bold] .bt:hover{border-color:#c6ff3d}
+[data-theme=bold] .bt:nth-child(3n+2) .bn{color:#ff4fd8}[data-theme=bold] .bt:last-child{background:#c6ff3d;color:#050505;border-color:#c6ff3d}[data-theme=bold] .bt:last-child .bl{color:#050505}
+[data-theme=bold] .big .w{color:rgba(244,241,234,.12)}[data-theme=bold] .big .w.lit:nth-child(4n+3){color:#c6ff3d}
+[data-theme=bold] .clist,[data-theme=bold] .crow{border-color:#262626}[data-theme=bold] .cn,[data-theme=bold] .ca{color:#c6ff3d}[data-theme=bold] .crow:hover{background:linear-gradient(90deg,rgba(198,255,61,.1),transparent)}
+[data-theme=bold] .hk,[data-theme=bold] .of,[data-theme=bold] .steps li,[data-theme=bold] .beats li{background:#111;border-color:#222}
+[data-theme=bold] .hk figcaption,[data-theme=bold] .kick{color:#c6ff3d}[data-theme=bold] .hk.tm{background:#ff4fd8}[data-theme=bold] .hk.tm figcaption{color:#050505}
+[data-theme=bold] .hk:nth-child(3n+2) blockquote{color:#c6ff3d}
+[data-theme=bold] .nums{background:linear-gradient(180deg,#050505 30%,#16200a)}
+[data-theme=bold] .fc{background:#161616;color:#f4f1ea;box-shadow:0 20px 40px -20px #000}[data-theme=bold] .fc span{color:#9a958c}
+[data-theme=bold] .fc.f1{background:#c6ff3d;color:#050505}[data-theme=bold] .fc.f2{background:#ff4fd8;color:#050505}[data-theme=bold] .fc.f3{background:#4d7cff;color:#fff}
+[data-theme=bold] .fc.f1 span,[data-theme=bold] .fc.f2 span{color:#050505}[data-theme=bold] .fc.f3 span{color:#fff}
+[data-theme=bold] .cnums .fc:nth-child(1){background:#c6ff3d;color:#050505}[data-theme=bold] .cnums .fc:nth-child(1) span{color:#050505}
+[data-theme=bold] .qc{background:#ff4fd8}[data-theme=bold] .qc p{color:#050505}
+[data-theme=bold] .chip{border-color:#f4f1ea}[data-theme=bold] .chip.on{background:#c6ff3d;color:#050505;border-color:#c6ff3d}
+[data-theme=bold] .at.card{background:#161616;color:#f4f1ea}[data-theme=bold] .at.card:nth-child(3n){background:#c6ff3d;color:#050505}[data-theme=bold] .at.card:nth-child(5n){background:#ff4fd8;color:#050505}
+[data-theme=bold] .at.card:nth-child(3n) .kick,[data-theme=bold] .at.card:nth-child(5n) .kick{color:#050505}
+[data-theme=bold] .bar i{background:linear-gradient(90deg,#c6ff3d var(--w),#262626 var(--w))}
+[data-theme=bold] .madlib option{background:#111}[data-theme=bold] .lc{color:#f4f1ea}
+[data-theme=bold] .foot{background:#050505;border-color:#1d1d1d}
+[data-theme=bold] .rb{color:#9a958c}
+
+:root[data-theme=masala]{--cream:#fff4e2;--cream2:#ffe9c7;--ink:#1b0f0a;--ink2:#2a1a12;--gold:#ff5a1f;--gold2:#e0451a;--pink:#e0177c;--mut:#7a5f4f;--mut-d:#c9ab95;--line:#f0d9b5}
+[data-theme=masala] .h .se{color:#ff5a1f}[data-theme=masala] .dark .h .se{color:#ff7a45}
+[data-theme=masala] .btn.gold{color:#fff}[data-theme=masala] .btn.gold:hover{background:#ff7038}[data-theme=masala] .ar{color:#fff}
+[data-theme=masala] .logo{background:#ff5a1f;color:#fff}
+[data-theme=masala] .drop{background:#e0177c;color:#fff}[data-theme=masala] .drop .kick{color:#fff}
+[data-theme=masala] .bt{background:#2a1a12;border-color:#3d271b}[data-theme=masala] .bt:nth-child(3n+2) .bn{color:#ff7a45}[data-theme=masala] .bt:last-child{background:#ff5a1f;color:#fff;border-color:#ff5a1f}[data-theme=masala] .bt:last-child .bl{color:#fff}
+[data-theme=masala] .big .w.lit:nth-child(4n+3){color:#ff7a45}
+[data-theme=masala] .hk,[data-theme=masala] .of,[data-theme=masala] .steps li{background:#fffaf1}[data-theme=masala] .hk.tm{background:#ff5a1f}
+[data-theme=masala] .hk:nth-child(3n+2){background:#ffe9c7}
+[data-theme=masala] .nums{background:linear-gradient(180deg,#fff4e2 30%,#ffcf9e)}
+[data-theme=masala] .fc.f1{background:#ff5a1f;color:#fff}[data-theme=masala] .fc.f2{background:#e0177c;color:#fff}[data-theme=masala] .fc.f3{background:#0e8c8c;color:#fff}
+[data-theme=masala] .fc.f1 span,[data-theme=masala] .fc.f2 span,[data-theme=masala] .fc.f3 span{color:#fff}
+[data-theme=masala] .crow:hover{background:linear-gradient(90deg,rgba(255,90,31,.14),transparent)}[data-theme=masala] .clist,[data-theme=masala] .crow{border-color:#3d271b}
+[data-theme=masala] .bar i{background:linear-gradient(90deg,#ff5a1f var(--w),#3d271b var(--w))}
+[data-theme=masala] .qc{background:#e0177c}[data-theme=masala] .qc p{color:#fff}
+[data-theme=bold] .cx b{color:#f4f1ea}
+.ct{font-size:clamp(1.3rem,2.3vw,2.3rem);overflow-wrap:normal}.bn{font-size:clamp(1.05rem,1.45vw,1.55rem);overflow-wrap:normal;word-break:normal}
+@media(max-width:860px){.ct,.bn{overflow-wrap:anywhere}}
