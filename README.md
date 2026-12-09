@@ -17,7 +17,7 @@ I run the team that writes, briefs and ships performance ads: static, UGC, playa
 - 🌍 **Global clients** → [manasvimishra605-lab.github.io/writer](https://manasvimishra605-lab.github.io/writer/)
 - 🇮🇳 **Indian brands** → [manasvimishra605-lab.github.io/writer/india](https://manasvimishra605-lab.github.io/writer/india/)
 
-**Case studies:** [PlayChat](https://manasvimishra605-lab.github.io/writer/work/playchat/) · [FRND International](https://manasvimishra605-lab.github.io/writer/work/frnd-international/) · [AI Studio](https://manasvimishra605-lab.github.io/writer/work/ai-studio/) · [FRND India](https://manasvimishra605-lab.github.io/writer/india/work/frnd/) · [AI Kahaniyaan](https://manasvimishra605-lab.github.io/writer/india/work/ai-kahaniyaan/)
+**Case studies:** [PlayChat](https://manasvimishra605-lab.github.io/writer/work/playchat/) · [FRND International](https://manasvimishra605-lab.github.io/writer/work/frnd-international/) · [AI Studio](https://manasvimishra605-lab.github.io/writer/work/ai-studio/) · [FRND India](https://manasvimishra605-lab.github.io/writer/work/frnd-india/) · [AI Kahaniyaan](https://manasvimishra605-lab.github.io/writer/work/ai-kahaniyaan/) · [All ads](https://manasvimishra605-lab.github.io/writer/archive/)
 
 ### What I do
 `Creative strategy` `Hook & script writing` `UGC & creator ads` `Playable ads` `AI video ads` `Regional-language ads` `Paid social testing` `Team lead (20–25)`
