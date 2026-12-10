@@ -263,3 +263,11 @@ transform:translateX(-50%) rotate(calc(var(--i) * 11deg)) translateY(calc(var(--
 .h.xl.long{font-size:clamp(2.1rem,6.2vw,6rem)}
 @media(max-width:860px){.cm:has(.qc){min-width:0}.h.xl.long{font-size:clamp(1.9rem,9.6vw,3.4rem)}}
 [data-theme=bold] .beats p,[data-theme=bold] .steps p{color:#f4f1ea}
+@media(min-width:1101px){.bgrid{grid-template-columns:repeat(4,1fr)}}
+/* detailed role sections (PhysicsWallah) */
+.dsec{border-top:1px solid var(--line)}.dsec .h.md{margin:10px 0 0}
+.dlist{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.dlist li{background:#fff8ea;border:1px solid var(--line);border-radius:18px;padding:24px 24px 24px 54px;position:relative;font-size:17px;line-height:1.5;font-weight:500}
+.dlist li::before{content:"✦";position:absolute;left:22px;top:23px;color:var(--gold)}
+[data-theme=bold] .dsec{border-color:#1d1d1d}[data-theme=bold] .dlist li{background:#111;border-color:#222;color:#f4f1ea}[data-theme=bold] .dlist li::before{color:#c6ff3d}
+@media(max-width:860px){.dlist{grid-template-columns:1fr}}
