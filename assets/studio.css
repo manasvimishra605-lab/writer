@@ -254,3 +254,12 @@ transform:translateX(-50%) rotate(calc(var(--i) * 11deg)) translateY(calc(var(--
 [data-theme=bold] .cx b{color:#f4f1ea}
 .ct{font-size:clamp(1.3rem,2.3vw,2.3rem);overflow-wrap:normal}.bn{font-size:clamp(1.05rem,1.45vw,1.55rem);overflow-wrap:normal;word-break:normal}
 @media(max-width:860px){.ct,.bn{overflow-wrap:anywhere}}
+/* career timeline + link cards (PhysicsWallah, earlier work) */
+.career .crow{grid-template-columns:150px 1.1fr 1.6fr 40px}.career .cx{display:none}.career .cn{font-size:18px}
+.career .ct{font-size:clamp(1.4rem,2.6vw,2.4rem)}
+.of.lk{text-decoration:none;color:inherit}.of.lk h3{font-size:clamp(1.2rem,1.8vw,1.6rem)}
+@media(max-width:860px){.career .crow{grid-template-columns:1fr 30px;row-gap:6px}.career .cn{grid-column:1/-1;font-size:15px}.career .cg{display:block;grid-column:1/-1;grid-row:3}}
+.chero>.hc{min-width:0}.chero .kick{overflow-wrap:anywhere}.cm:has(.qc){min-width:240px}
+.h.xl.long{font-size:clamp(2.1rem,6.2vw,6rem)}
+@media(max-width:860px){.cm:has(.qc){min-width:0}.h.xl.long{font-size:clamp(1.9rem,9.6vw,3.4rem)}}
+[data-theme=bold] .beats p,[data-theme=bold] .steps p{color:#f4f1ea}
