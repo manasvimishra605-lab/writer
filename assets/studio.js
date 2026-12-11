@@ -86,3 +86,105 @@
     addEventListener("keydown", (ev) => { if (lb.hidden) return; if (ev.key === "Escape") close(); if (ev.key === "ArrowRight") go(1); if (ev.key === "ArrowLeft") go(-1); });
   }
 })();
+
+/* ===== motion layer: curtain transitions, reveals, tilt, velocity skew, reel loops ===== */
+(() => {
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(pointer: fine)').matches;
+  const root = document.documentElement;
+
+  // 1. Curtain page transition (3 colour bars)
+  const cur = document.createElement('div');
+  cur.className = 'curtain'; cur.setAttribute('aria-hidden', 'true');
+  cur.innerHTML = '<i></i><i></i><i></i><b>Manasvi Mishra</b>';
+  document.body.appendChild(cur);
+  if (!RM) {
+    if (sessionStorage.getItem('mm-cur')) { cur.classList.add('cover'); sessionStorage.removeItem('mm-cur'); }
+    requestAnimationFrame(() => requestAnimationFrame(() => { cur.classList.remove('cover'); cur.classList.add('out'); }));
+    document.addEventListener('click', ev => {
+      const a = ev.target.closest('a[href]');
+      if (!a || a.target === '_blank' || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
+      const u = new URL(a.href, location.href);
+      if (u.origin !== location.origin || (u.pathname === location.pathname && u.hash)) return;
+      ev.preventDefault();
+      try { sessionStorage.setItem('mm-cur', '1'); } catch (_) {}
+      cur.classList.remove('out'); cur.classList.add('in');
+      setTimeout(() => { location.href = u.href; }, 620);
+    });
+    addEventListener('pageshow', e => { if (e.persisted) { cur.classList.remove('in', 'cover'); cur.classList.add('out'); } });
+  }
+
+  // 2. Staggered clip reveals for cards
+  const cards = document.querySelectorAll('.tc, .at, .bt, .dsec, .career li, .num, .beats > *');
+  cards.forEach(el => el.classList.add('rv'));
+  root.classList.add('mo');
+  const io = new IntersectionObserver(es => {
+    let n = 0;
+    es.forEach(en => { if (en.isIntersecting) { en.target.style.setProperty('--d', (n++ % 6) * 80 + 'ms'); en.target.classList.add('on'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  cards.forEach(el => io.observe(el));
+
+  // 3. Headline word rise
+  document.querySelectorAll('h1').forEach(h => {
+    if (h.dataset.split || RM) return; h.dataset.split = 1;
+    const walk = node => [...node.childNodes].forEach(c => {
+      if (c.nodeType === 3 && c.textContent.trim()) {
+        const f = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(w => {
+          if (!w.trim()) { f.append(w); return; }
+          const s = document.createElement('span'); s.className = 'wd'; s.innerHTML = '<span></span>'; s.firstChild.textContent = w; f.append(s);
+        });
+        c.replaceWith(f);
+      } else if (c.nodeType === 1) walk(c);
+    });
+    walk(h);
+    h.querySelectorAll('.wd > span').forEach((s, i) => s.style.setProperty('--i', i));
+    h.classList.add('wsplit');
+  });
+
+  // 4. Reel loops: play only while visible
+  const vids = document.querySelectorAll('video.mv');
+  const vio = new IntersectionObserver(es => es.forEach(en => {
+    const v = en.target;
+    if (en.isIntersecting && !RM) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+  }), { threshold: .35 });
+  vids.forEach(v => vio.observe(v));
+
+  if (RM) return;
+
+  // 5. 3D tilt + glare on thumbnails
+  if (fine) document.querySelectorAll('.tci, .at .ph').forEach(el => {
+    el.classList.add('tilt');
+    el.addEventListener('pointermove', e => {
+      const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      el.style.setProperty('--rx', (-y * 14).toFixed(2) + 'deg'); el.style.setProperty('--ry', (x * 16).toFixed(2) + 'deg');
+      el.style.setProperty('--gx', (x + .5) * 100 + '%'); el.style.setProperty('--gy', (y + .5) * 100 + '%');
+    });
+    el.addEventListener('pointerleave', () => { el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg'); });
+  });
+
+  // 6. Scroll-velocity skew on grids
+  const grids = document.querySelectorAll('.tgrid, .wall, .bgrid, #wall');
+  let last = scrollY, sk = 0;
+  const tick = () => {
+    const v = scrollY - last; last = scrollY;
+    sk += (Math.max(-6, Math.min(6, v * .12)) - sk) * .12;
+    grids.forEach(g => g.style.transform = Math.abs(sk) > .05 ? `skewY(${sk.toFixed(2)}deg)` : '');
+    requestAnimationFrame(tick);
+  };
+  if (grids.length) requestAnimationFrame(tick);
+
+  // 7. Cursor label on cards
+  if (fine) {
+    const c = document.createElement('div'); c.className = 'cur'; document.body.appendChild(c);
+    let tx = 0, ty = 0, cx = 0, cy = 0;
+    addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; });
+    const loop = () => { cx += (tx - cx) * .2; cy += (ty - cy) * .2; c.style.transform = `translate(${cx}px,${cy}px)`; requestAnimationFrame(loop); };
+    loop();
+    document.addEventListener('pointerover', e => {
+      const a = e.target.closest('.tc, .at');
+      if (a) { c.textContent = a.querySelector('video') || /reel/.test(a.href) ? 'Watch' : 'Open'; c.classList.add('on'); }
+      else c.classList.remove('on');
+    });
+  }
+})();

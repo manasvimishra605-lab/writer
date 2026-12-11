@@ -281,3 +281,39 @@ transform:translateX(-50%) rotate(calc(var(--i) * 11deg)) translateY(calc(var(--
 [data-theme=bold] .tci{border-color:#222}[data-theme=bold] .tco{color:#c6ff3d}
 @media(max-width:1100px){.tgrid{grid-template-columns:repeat(3,1fr)}}@media(max-width:860px){.tgrid{grid-template-columns:1fr 1fr;gap:12px}.tct{font-size:15px}}
 .at.cv .ph{aspect-ratio:4/5}.at.cv .ph img{width:100%;height:100%;object-fit:cover;display:block}.at.cv .rt{text-decoration:none}
+/* ===== motion layer ===== */
+.curtain{position:fixed;inset:0;z-index:9999;pointer-events:none;display:grid;grid-template-columns:repeat(3,1fr)}
+.curtain i{display:block;transform:translateY(100%);transition:transform .6s cubic-bezier(.77,0,.18,1)}
+.curtain i:nth-child(1){background:#c6ff3d}.curtain i:nth-child(2){background:#ff4fd8;transition-delay:.06s}.curtain i:nth-child(3){background:#0b0b0b;transition-delay:.12s}
+.curtain b{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(28px,6vw,80px)/1 var(--display,inherit);color:#fff;mix-blend-mode:difference;letter-spacing:-.02em;opacity:0;transition:opacity .3s}
+.curtain.cover i,.curtain.in i{transform:none}.curtain.cover b,.curtain.in b{opacity:1}
+.curtain.cover i{transition:none}
+.curtain.out i{transform:translateY(-100%)}.curtain.out i:nth-child(1){transition-delay:.12s}.curtain.out i:nth-child(3){transition-delay:0s}
+.curtain.in{pointer-events:auto}
+.mo .rv{clip-path:inset(18% 0 0 0 round 18px);opacity:0;transform:translateY(60px) skewY(4deg) scale(.96);transition:clip-path 1s cubic-bezier(.2,.8,.2,1) var(--d,0ms),opacity .7s ease var(--d,0ms),transform 1s cubic-bezier(.2,.8,.2,1) var(--d,0ms)}
+.mo .rv.on{clip-path:inset(0 0 0 0 round 0);opacity:1;transform:none}
+.wsplit .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.wsplit .wd>span{display:inline-block;transform:translateY(110%) rotate(6deg);animation:wdup .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.35s + var(--i) * 60ms)}
+@keyframes wdup{to{transform:none}}
+.tci,.at .ph{position:relative}
+.tci img,.tci video,.at.cv .ph img,.at.cv .ph video{width:100%;height:100%;object-fit:cover;display:block}
+.tci img,.at.cv .ph img{animation:kb 14s ease-in-out infinite alternate}
+.tc:nth-child(2n) .tci img,.at.cv:nth-child(2n) .ph img{animation-direction:alternate-reverse}
+@keyframes kb{0%{transform:scale(1.02) translate(0,0)}100%{transform:scale(1.14) translate(-3%,-2%)}}
+.tilt{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .5s;will-change:transform}
+.tilt::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.35),transparent 45%);opacity:0;transition:opacity .3s;mix-blend-mode:overlay}
+.tilt:hover::after{opacity:1}
+.tc:hover .tci.tilt{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0)) translateY(-8px)}
+.live{position:absolute;left:12px;bottom:12px;font:700 11px/1 var(--mono,inherit);letter-spacing:.08em;text-transform:uppercase;background:#ff4fd8;color:#0b0b0b;padding:7px 10px;border-radius:99px;font-style:normal;z-index:2;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,79,216,0)}0%,100%{box-shadow:0 0 0 0 rgba(255,79,216,.6)}}
+.tgrid,.wall,.bgrid,#wall{will-change:transform;transform-origin:center}
+.cur{position:fixed;left:0;top:0;z-index:9000;pointer-events:none;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:#c6ff3d;color:#0b0b0b;display:grid;place-items:center;font:800 13px/1 var(--display,inherit);letter-spacing:.04em;text-transform:uppercase;scale:0;transition:scale .35s cubic-bezier(.2,.8,.2,1)}
+.cur.on{scale:1}
+@media(prefers-reduced-motion:reduce){.curtain,.cur{display:none}.mo .rv{clip-path:none;opacity:1;transform:none}.wsplit .wd>span{transform:none}}
+.tci .bl,.at .ph .bl{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(22px) saturate(1.4) brightness(.7)}
+.tci img.fit,.at.cv .ph img.fit{position:relative;object-fit:contain;animation-name:kbs}
+@keyframes kbs{0%{transform:scale(1)}100%{transform:scale(1.06)}}
+.tci,.at.cv .ph{overflow:hidden}
+.curtain b{font-family:inherit;font-weight:800;font-size:clamp(32px,7vw,96px);line-height:1;text-transform:uppercase}
+.wsplit .wd{padding-right:.08em;margin-right:-.08em;padding-left:.02em;margin-left:-.02em}
+.wsplit .wd{overflow:visible;clip-path:inset(-60% -40% -.04em -40%);padding:0;margin:0}
