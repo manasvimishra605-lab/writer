@@ -188,3 +188,17 @@
     });
   }
 })();
+
+/* top posts filter */
+(() => {
+  const chips = document.querySelectorAll('[data-tf]'); if (!chips.length) return;
+  chips.forEach(ch => ch.addEventListener('click', () => {
+    chips.forEach(c => { c.classList.toggle('on', c === ch); c.setAttribute('aria-pressed', c === ch); });
+    const f = ch.dataset.tf;
+    document.querySelectorAll('.tp').forEach(t => {
+      const show = f === 'All' || t.dataset.acct === f;
+      t.classList.toggle('hide', !show);
+      if (show) { t.classList.remove('on'); requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('on'))); }
+    });
+  }));
+})();
