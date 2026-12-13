@@ -222,3 +222,21 @@
     setInterval(() => { s[i].classList.remove("on"); i = (i + 1) % s.length; s[i].classList.add("on"); }, 2600);
   });
 })();
+
+// motion tiles: type each real script line in, letter by letter, then swap
+(() => {
+  const rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const tiles = [...document.querySelectorAll(".mt[data-lines]")];
+  const write = (el, t) => { el.textContent = ""; el.classList.toggle("long", t.length > 42); t.split(" ").forEach((w, j) => { const s = document.createElement("span"); s.className = "ch"; s.textContent = w; s.style.animationDelay = `${j * 70}ms`; el.appendChild(s); el.appendChild(document.createTextNode(" ")); }); };
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    const t = en.target;
+    if (!en.isIntersecting) { clearInterval(t._iv); t._iv = 0; return; }
+    if (t._iv) return;
+    const lines = t.dataset.lines.split("\u001f"), el = t.querySelector(".mtl"); let i = 0;
+    if (rm) return;
+    write(el, lines[0]);
+    if (lines.length < 2) return;
+    t._iv = setInterval(() => { el.classList.add("out"); setTimeout(() => { i = (i + 1) % lines.length; el.classList.remove("out"); write(el, lines[i]); }, 350); }, 2800);
+  }), { threshold: .3 });
+  tiles.forEach(t => io.observe(t));
+})();
