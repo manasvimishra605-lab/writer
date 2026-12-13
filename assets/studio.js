@@ -202,3 +202,23 @@
     });
   }));
 })();
+
+// win wall: count-up + 2 AM hook rotator
+(() => {
+  const d = document, rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const cio = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return; cio.unobserve(en.target);
+    const el = en.target, txt = el.textContent, m = txt.match(/^([^\d]*)([\d.]+)(.*)$/);
+    if (!m || rm) return;
+    const end = parseFloat(m[2]), dec = (m[2].split(".")[1] || "").length, t0 = performance.now(), dur = 1400;
+    const step = t => { const p = Math.min(1, (t - t0) / dur), v = end * (1 - Math.pow(1 - p, 3));
+      el.textContent = m[1] + v.toFixed(dec) + m[3]; if (p < 1) requestAnimationFrame(step); else el.textContent = txt; };
+    requestAnimationFrame(step);
+  }), { threshold: .4 });
+  d.querySelectorAll("[data-count]").forEach(el => cio.observe(el));
+  d.querySelectorAll(".amr").forEach(r => {
+    const s = [...r.querySelectorAll(".am")]; let i = 0;
+    if (rm || s.length < 2) return;
+    setInterval(() => { s[i].classList.remove("on"); i = (i + 1) % s.length; s[i].classList.add("on"); }, 2600);
+  });
+})();
