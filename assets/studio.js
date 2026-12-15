@@ -240,3 +240,26 @@
   }), { threshold: .3 });
   tiles.forEach(t => io.observe(t));
 })();
+
+// data dashboard count-up + company card spotlight
+(() => {
+  const d = document, reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const run = (el) => {
+    const t = el.textContent, m = t.match(/^([^\d]*)([\d,.]+)(.*)$/);
+    if (!m || reduced) return;
+    const target = parseFloat(m[2].replace(/,/g, "")), dec = (m[2].split(".")[1] || "").length, comma = m[2].includes(",");
+    const t0 = performance.now(), dur = 1300;
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / dur), v = target * (1 - Math.pow(1 - p, 3));
+      let s = v.toFixed(dec); if (comma) s = Number(s).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      el.textContent = m[1] + s + m[3];
+      if (p < 1) requestAnimationFrame(step); else el.textContent = t;
+    };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { run(x.target); io.unobserve(x.target); } }), { threshold: 0.6 });
+  d.querySelectorAll("[data-count]").forEach((el) => io.observe(el));
+  d.querySelectorAll(".co").forEach((c) => c.addEventListener("pointermove", (ev) => {
+    const r = c.getBoundingClientRect(); c.style.setProperty("--mx", `${ev.clientX - r.left}px`); c.style.setProperty("--my", `${ev.clientY - r.top}px`);
+  }));
+})();
