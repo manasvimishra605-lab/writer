@@ -264,3 +264,14 @@
   }));
 })();
 document.querySelectorAll(".hchips").forEach(g=>g.addEventListener("click",ev=>{const b=ev.target.closest(".hchip");if(!b)return;g.querySelectorAll(".hchip").forEach(x=>x.classList.toggle("on",x===b));const m=b.dataset.m;g.parentElement.querySelectorAll(".hl").forEach(c=>c.hidden=m!=="all"&&c.dataset.m!==m)}));
+/* ===== arcade: HP bar, achievements, tilt, genre tabs ===== */
+(()=>{const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const hp=document.createElement("i");hp.className="hpbar";hp.setAttribute("aria-hidden","true");document.body.appendChild(hp);
+const sp=()=>{const d=document.documentElement;hp.style.setProperty("--p",(d.scrollTop/Math.max(1,d.scrollHeight-innerHeight)).toFixed(4))};addEventListener("scroll",sp,{passive:true});sp();
+const ACH={genres:["🎮","Genre library unlocked"],engine:["⚙️","38,549 creative pieces"],data:["📈","−94% CPI · Telugu Gulf ad"],boss:["👑","Boss level: PW reels"],gaming:["🕹️","Gaming ads unlocked"]};
+const t=document.createElement("div");t.className="ach";t.setAttribute("role","status");t.innerHTML="<i></i><div><b>ACHIEVEMENT UNLOCKED</b><span></span></div>";document.body.appendChild(t);
+let tm;const seen=new Set();const show=(k)=>{if(seen.has(k))return;seen.add(k);t.querySelector("i").textContent=ACH[k][0];t.querySelector("span").textContent=ACH[k][1];t.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>t.classList.remove("on"),2600)};
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)show(x.target.id)}),{threshold:.25});Object.keys(ACH).forEach(k=>{const el=document.getElementById(k);el&&io.observe(el)})}
+document.querySelectorAll(".gtabs").forEach(g=>{const grid=g.closest(".genres").querySelector(".ggrid");const apply=m=>{g.querySelectorAll(".gtab").forEach(b=>{const on=b.dataset.g===m;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});grid.querySelectorAll(".gc").forEach(c=>c.hidden=!(m==="all"||c.dataset.mk===m||c.dataset.mk==="both"))};apply(grid.dataset.first);g.addEventListener("click",ev=>{const b=ev.target.closest(".gtab");b&&apply(b.dataset.g)})});
+if(!rm&&matchMedia("(hover:hover)").matches)document.querySelectorAll("[data-tilt]").forEach(c=>{c.addEventListener("pointermove",ev=>{const r=c.getBoundingClientRect();c.style.setProperty("--ry",((ev.clientX-r.left)/r.width-.5)*10+"deg");c.style.setProperty("--rx",(.5-(ev.clientY-r.top)/r.height)*10+"deg")});c.addEventListener("pointerleave",()=>{c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")})});
+})();
