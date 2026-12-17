@@ -263,3 +263,4 @@
     const r = c.getBoundingClientRect(); c.style.setProperty("--mx", `${ev.clientX - r.left}px`); c.style.setProperty("--my", `${ev.clientY - r.top}px`);
   }));
 })();
+document.querySelectorAll(".hchips").forEach(g=>g.addEventListener("click",ev=>{const b=ev.target.closest(".hchip");if(!b)return;g.querySelectorAll(".hchip").forEach(x=>x.classList.toggle("on",x===b));const m=b.dataset.m;g.parentElement.querySelectorAll(".hl").forEach(c=>c.hidden=m!=="all"&&c.dataset.m!==m)}));

@@ -417,3 +417,19 @@ figcaption b{font-size:17px}figcaption span{font-size:13px;color:var(--mut-d)}
 /* gaming ads */
 .gcap{margin:4px 0 0;font-size:14px;line-height:1.4;opacity:.72}
 #gaming .track+.btn{margin-top:4px}
+.hlib .lead{max-width:640px}
+.hchips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.hchip{font:700 13px var(--sans);border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:9px 15px;cursor:pointer;transition:background .3s,color .3s}
+.hchip i{font-style:normal;opacity:.55;margin-left:4px}.hchip.on,.hchip:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.hlg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.hl{background:#fff8ea;border:1px solid var(--line);border-radius:18px;transition:transform .4s var(--ease),border-color .3s}
+.hl:hover{transform:translateY(-3px);border-color:var(--gold)}.hl[hidden]{display:none}
+.hl summary{list-style:none;cursor:pointer;padding:22px;display:flex;flex-direction:column;gap:8px}.hl summary::-webkit-details-marker{display:none}
+.hl .hn{font:800 11px var(--sans);letter-spacing:.14em;color:var(--gold2)}
+.hl b{font:400 clamp(1.15rem,1.5vw,1.35rem)/1.25 var(--serif)}
+.hl .he{font-size:14px;color:var(--mut)}
+.hl .hm{font:800 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);margin-top:4px}
+.hl p{margin:0;padding:0 22px 22px;font-size:15px;line-height:1.5}.hl p .kick{display:block;margin-bottom:6px}
+.hl[open]{border-color:var(--gold)}
+[data-theme=bold] .hl{background:#111;border-color:#222;color:#f4f1ea}[data-theme=bold] .hl .he{color:#a79d8b}[data-theme=bold] .hl .hn,[data-theme=bold] .hl .hm{color:#c6ff3d}
+[data-theme=bold] .hchip{border-color:#333}[data-theme=bold] .hchip.on,[data-theme=bold] .hchip:hover{background:#c6ff3d;border-color:#c6ff3d;color:#050505}
