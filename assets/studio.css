@@ -410,3 +410,6 @@ figcaption b{font-size:17px}figcaption span{font-size:13px;color:var(--mut-d)}
 .pills{display:flex;flex-wrap:wrap;gap:8px}.pills span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;transition:.3s}.pills span:hover{border-color:var(--gold);color:var(--gold2)}
 @media(max-width:860px){.abx{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.dbt i{transition:none}.co,.kp{transition:none}}
+/* gaming ads */
+.gcap{margin:4px 0 0;font-size:14px;line-height:1.4;opacity:.72}
+#gaming .track+.btn{margin-top:4px}

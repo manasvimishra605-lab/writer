@@ -12,6 +12,7 @@ Key results (shown as % and × only):
 
 ## Pages
 - [Home](https://manasvimishra605-lab.github.io/writer/)
+- [Gaming ads](https://manasvimishra605-lab.github.io/writer/work/gaming/)
 - [PlayChat case study](https://manasvimishra605-lab.github.io/writer/work/playchat/)
 - [FRND international case study](https://manasvimishra605-lab.github.io/writer/work/frnd-international/)
 - [AI Studio](https://manasvimishra605-lab.github.io/writer/work/ai-studio/)
