@@ -331,7 +331,7 @@ const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;let a0=-Math.PI/
 st.addEventListener("pointerover",e=>{if(e.target.closest(".orb"))hov=true});st.addEventListener("pointerout",e=>{if(e.target.closest(".orb"))hov=false});
 st.addEventListener("focusin",()=>hov=true);st.addEventListener("focusout",()=>hov=false);
 if("IntersectionObserver" in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(st);
-const place=()=>{const W=st.clientWidth,H=st.clientHeight,RX=W*.4,RY=H*.2;os.forEach((o,i)=>{const a=a0+i/os.length*Math.PI*2,d=Math.sin(a),x=Math.cos(a)*RX,y=d*RY+H*.04,sc=.74+.3*(d+1)/2;
+const place=()=>{const W=st.clientWidth,H=st.clientHeight,RX=W*(W<500?.37:.46),RY=H*.15;os.forEach((o,i)=>{const a=a0+i/os.length*Math.PI*2,d=Math.sin(a),x=Math.cos(a)*RX,y=d*RY+H*.2,sc=.66+.28*(d+1)/2;
 o.style.transform=`translate(-50%,-50%) translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;o.style.zIndex=d>0?Math.round(6+d*10):Math.round(4+d*3);o.classList.toggle("back",d<-.15)})};
 const loop=now=>{const dt=Math.min(64,now-last);last=now;if(vis&&!hov&&!rm)a0+=dt*.00016;if(vis)place();requestAnimationFrame(loop)};place();requestAnimationFrame(loop);addEventListener("resize",place)})();
 /* statics carousels: drag to scroll + 3D swing by distance from centre */

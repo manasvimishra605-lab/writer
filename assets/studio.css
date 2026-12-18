@@ -1082,3 +1082,9 @@ html.intro-on{overflow:hidden}
 .ioct{bottom:2vh!important;width:min(38vmin,330px)!important}
 .feath{display:none!important}
 @media(max-width:700px){.ioct{bottom:18vh!important;width:min(62vw,260px)!important}}
+/* hero: photo up front, work cards orbit low around it */
+.mepic{top:38%;width:min(46%,320px);transform:translate(-50%,-50%) rotate(-1.5deg);animation:mefloat2 6s ease-in-out infinite}
+@keyframes mefloat2{50%{transform:translate(-50%,-51.5%) rotate(1deg)}}
+.mepic::after{content:"";position:absolute;left:8%;right:8%;bottom:-26px;height:22px;border-radius:50%;background:radial-gradient(rgba(255,62,165,.45),transparent 70%);filter:blur(6px)}
+.orb{width:19%}
+@media(max-width:860px){.mepic{width:min(50%,230px);top:37%}.orb{width:23%}}
