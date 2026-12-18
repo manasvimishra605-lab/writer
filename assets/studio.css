@@ -862,3 +862,55 @@ a.pj:hover{transform:translateY(-5px);border-color:var(--h);box-shadow:0 20px 60
 @media(prefers-reduced-motion:reduce){.crit *{animation:none!important}}
 .skills .h.xl{font-size:clamp(48px,6.4vw,100px)}
 .door .peek{top:118px;bottom:auto;right:6px;width:104px;z-index:2}@media(max-width:520px){.door .peek{width:88px;top:120px}}
+
+/* ===== CINEMATIC INTRO ===== */
+.intro{display:none}
+html.intro-on{overflow:hidden}
+.intro.play{display:block;position:fixed;inset:0;z-index:200;background:#f5ecd7;overflow:hidden;animation:iout .7s ease 5.4s forwards}
+@keyframes iout{to{opacity:0;visibility:hidden}}
+.intro .cmx{position:absolute;inset:0;display:grid;place-items:center;perspective:1200px}
+.intro .cpage{width:min(118vw,1500px);aspect-ratio:16/10;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:14px;padding:14px;background:#fff;
+ box-shadow:0 30px 80px rgba(0,0,0,.35);transform-origin:50% 50%;animation:icam 2.6s cubic-bezier(.7,0,.2,1) .2s both}
+@keyframes icam{0%{transform:rotateX(18deg) rotateZ(-6deg) scale(.72) translateY(40px)}55%{transform:rotateX(0) rotateZ(-2deg) scale(.9)}100%{transform:rotateZ(0) scale(3.4)}}
+.intro .cp{position:relative;border:5px solid #111;background-size:cover;background-position:50% 30%;overflow:hidden;transform:scale(.6);opacity:0;animation:ipan .45s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i) * .09s + .25s)}
+.intro .cp::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.28) 1px,transparent 1.6px) 0 0/7px 7px;mix-blend-mode:multiply}
+@keyframes ipan{to{transform:none;opacity:1}}
+.intro .cp:nth-child(odd){transform:scale(.6) rotate(-3deg)}
+.pow{position:absolute;z-index:2;font:900 clamp(14px,1.8vw,26px)/1 var(--sans);letter-spacing:.02em;color:#111;background:#ffe14a;border:4px solid #111;padding:8px 12px;box-shadow:5px 5px 0 #111;transform:rotate(-6deg)}
+.pow.p0{left:8%;top:10%}.pow.p1{right:8%;bottom:12%;background:#ff4fa0;color:#fff;transform:rotate(5deg)}.pow.p2{left:10%;bottom:10%;background:#27e3ff;transform:rotate(-3deg)}
+.intro .mon{background:#1b1b1f;display:grid;place-items:center;padding:6%}
+.intro .bez{position:relative;width:100%;height:100%;border-radius:10px;background:#000;border:8px solid #2a2a33;box-shadow:inset 0 0 0 2px #444;overflow:hidden}
+.intro .bez video{width:100%;height:100%;object-fit:cover}
+.intro .p-m{left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);font-size:clamp(12px,1.3vw,20px)}
+.intro .dots{position:absolute;inset:0;pointer-events:none;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,225,74,.0) 0 8deg,rgba(255,225,74,.55) 8deg 10deg);opacity:0;animation:iray 1.2s ease 2.55s both}
+@keyframes iray{0%{opacity:0;transform:scale(.6) rotate(0)}30%{opacity:1}100%{opacity:.25;transform:scale(1.4) rotate(20deg)}}
+.intro .flash{position:absolute;inset:0;background:#fff;opacity:0;animation:iflash .5s ease 2.55s both}
+@keyframes iflash{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.intro::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(60% 60% at 50% 50%,rgba(7,4,15,.55),#07040f);opacity:0;animation:idark .4s ease 2.65s forwards}
+@keyframes idark{to{opacity:1}}
+.ititle{position:absolute;inset:0;z-index:3;display:grid;place-content:center;justify-items:center;text-align:center;pointer-events:none;padding:0 16px}
+.metal{margin:0;display:grid;font:900 clamp(56px,13vw,210px)/.86 var(--sans);letter-spacing:-.02em;text-transform:uppercase}
+.metal span{background:linear-gradient(180deg,#fff 0%,#d9dee6 20%,#7b8592 44%,#f7f8fa 50%,#a3acb8 68%,#eef1f4 86%,#8a939e 100%);background-size:100% 200%;-webkit-background-clip:text;background-clip:text;color:transparent;
+ -webkit-text-stroke:1.5px rgba(255,255,255,.35);filter:drop-shadow(0 6px 0 #3a3f48) drop-shadow(0 18px 30px rgba(0,0,0,.6));opacity:0;transform:scale(3.2);animation:islam .5s cubic-bezier(.2,1.4,.4,1) 2.75s forwards,isheen 2.2s linear 3.2s infinite}
+.metal span:nth-child(2){animation-delay:2.95s,3.4s}
+@keyframes islam{0%{opacity:0;transform:scale(3.2);filter:blur(12px)}70%{opacity:1;transform:scale(.94)}85%{transform:scale(1.03) translateX(-4px)}100%{opacity:1;transform:none}}
+@keyframes isheen{to{background-position:0 200%}}
+.msub{margin:18px 0 0;color:#fff;font:400 clamp(11px,1.2vw,15px)/1.4 var(--px,var(--sans));letter-spacing:.08em;text-transform:uppercase;opacity:0;animation:ifade .5s ease 3.4s forwards}
+@keyframes ifade{to{opacity:.9}}
+.iasta{position:absolute;z-index:4;bottom:4vh;right:6vw;width:clamp(140px,18vw,240px);transform:translateX(70vw);animation:iwalk 1.3s cubic-bezier(.3,1.2,.5,1) 3.5s forwards}
+.iasta .crit .t-bob{animation-duration:.5s}
+@keyframes iwalk{to{transform:none}}
+.iskip{position:absolute;z-index:5;right:16px;top:16px;font:700 13px/1 var(--sans);padding:10px 14px;border-radius:999px;border:2px solid #111;background:#ffe14a;color:#111;cursor:pointer;box-shadow:3px 3px 0 #111}
+@media(max-width:700px){.intro .cpage{width:150vw;aspect-ratio:3/4}.pow{font-size:12px;padding:5px 7px;border-width:3px}.iasta{right:50%;margin-right:-70px;bottom:3vh}}
+/* ads as ads */
+.adu .adh{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;gap:8px;padding:10px 10px 22px;background:linear-gradient(rgba(7,4,15,.75),transparent);pointer-events:none}
+.adu .adh .snd{position:static;margin-left:auto;pointer-events:auto}
+.adi{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:900 14px/1 var(--sans);font-style:normal;color:#fff;border:2px solid #fff;flex:none}
+.adi.a-P{background:linear-gradient(135deg,#9b7bff,#ff3ea5)}.adi.a-F{background:linear-gradient(135deg,#ff8a1f,#ff2e5a)}
+.adh span{display:grid;line-height:1.1;color:#fff}.adh b{font:800 13px/1.1 var(--sans)}.adh small{font:500 10.5px/1.2 var(--sans);opacity:.85}
+.adu figcaption{padding:50px 10px 10px}.adu .adr{font:400 clamp(16px,1.6vw,22px)/1.05 var(--px,var(--sans));color:var(--h)}.adu.big .adr{font-size:clamp(24px,2.6vw,36px)}
+.adc{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding:9px 12px;border-radius:10px;background:#fff;color:#14062b;font:800 13px/1 var(--sans);text-transform:none;letter-spacing:0;opacity:1}
+.adc i{font-style:normal;font-size:18px}
+.pgrid.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.pgrid.g4{grid-template-columns:1fr 1fr}}
+.ips{padding-top:clamp(40px,6vw,80px)}
