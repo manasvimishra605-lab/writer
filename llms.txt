@@ -11,15 +11,15 @@ Key results (shown as % and × only):
 - An AI story page reached ~2M views in 26 posts
 
 ## Pages
-- [Home](https://manasvimishra605-lab.github.io/writer/)
-- [Gaming ads](https://manasvimishra605-lab.github.io/writer/work/gaming/)
-- [PlayChat case study](https://manasvimishra605-lab.github.io/writer/work/playchat/)
-- [FRND international case study](https://manasvimishra605-lab.github.io/writer/work/frnd-international/)
-- [AI Studio](https://manasvimishra605-lab.github.io/writer/work/ai-studio/)
-- [About](https://manasvimishra605-lab.github.io/writer/about/)
+- [Home](https://manasvimishra605-lab.github.io/aicreativestrategist/)
+- [Gaming ads](https://manasvimishra605-lab.github.io/aicreativestrategist/work/gaming/)
+- [PlayChat case study](https://manasvimishra605-lab.github.io/aicreativestrategist/work/playchat/)
+- [FRND international case study](https://manasvimishra605-lab.github.io/aicreativestrategist/work/frnd-international/)
+- [AI Studio](https://manasvimishra605-lab.github.io/aicreativestrategist/work/ai-studio/)
+- [About](https://manasvimishra605-lab.github.io/aicreativestrategist/about/)
 
 ## Contact
 - Book a creative audit: https://calendly.com/manasvimishra605
 - Email: manasvimishra605@gmail.com
 - LinkedIn: https://www.linkedin.com/in/manasvimishra-/
-- Portfolio for Indian brands: https://manasvimishra605-lab.github.io/writer/india/
+- Portfolio for Indian brands: https://manasvimishra605-lab.github.io/aicreativestrategist/india/
