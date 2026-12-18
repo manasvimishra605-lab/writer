@@ -1066,3 +1066,19 @@ html.intro-on{overflow:hidden}
 /* owl: warm spotlight glow behind Pixel */
 .owl3d::before{content:"";position:absolute;inset:6% 10% 14%;background:radial-gradient(circle at 50% 42%,rgba(255,196,130,.32),rgba(255,62,165,.14) 46%,transparent 70%);filter:blur(24px);z-index:-1;pointer-events:none;animation:owlglow 5s ease-in-out infinite alternate}
 @keyframes owlglow{to{opacity:.65;transform:scale(1.06)}}
+/* her photo replaces the owl */
+.owl.me{animation:none;filter:none}
+.owl.me img{display:block;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px #ff3ea5,0 0 24px rgba(39,227,255,.55),0 14px 30px rgba(0,0,0,.5)}
+.tbig .owl.me{width:min(170px,60%)}.peek .owl.me{width:100%}.turn i img{border-radius:50%;width:min(200px,40vw);aspect-ratio:1;object-fit:cover;box-shadow:0 0 0 4px #ff3ea5,0 0 40px rgba(39,227,255,.5)}
+.mepic{position:absolute;left:50%;top:47%;width:min(42%,300px);margin:0;transform:translate(-50%,-50%) rotate(-2deg);z-index:5;border-radius:24px;padding:8px;background:linear-gradient(140deg,#c6ff3d,#27e3ff 40%,#ff3ea5 75%,#ffb03b);box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 60px rgba(255,62,165,.35);animation:mefloat 6s ease-in-out infinite}
+.mepic img{display:block;width:100%;height:auto;border-radius:18px}
+.mepic figcaption{position:absolute;left:18px;right:18px;bottom:18px;padding:10px 12px;border-radius:12px;background:rgba(10,4,16,.72);backdrop-filter:blur(8px);color:#fff;display:grid;gap:2px}
+.mepic figcaption b{font:800 15px/1.1 system-ui,sans-serif;letter-spacing:.02em}.mepic figcaption i{font:500 11px/1.3 system-ui,sans-serif;font-style:normal;opacity:.8;text-transform:uppercase;letter-spacing:.08em}
+@keyframes mefloat{50%{transform:translate(-50%,-52%) rotate(1deg)}}
+@media(max-width:700px){.mepic{width:min(48%,220px)}.mepic figcaption{left:12px;right:12px;bottom:12px;padding:7px 9px}.mepic figcaption b{font-size:12px}.mepic figcaption i{font-size:9px}}
+.ioct img{width:100%;height:auto;border-radius:28px;box-shadow:0 0 0 6px #ff3ea5,0 0 80px rgba(39,227,255,.45)}
+.ioct{width:min(44vmin,380px)!important;bottom:8vh!important}
+@media(prefers-reduced-motion:reduce){.mepic{animation:none}}
+.ioct{bottom:2vh!important;width:min(38vmin,330px)!important}
+.feath{display:none!important}
+@media(max-width:700px){.ioct{bottom:18vh!important;width:min(62vw,260px)!important}}
