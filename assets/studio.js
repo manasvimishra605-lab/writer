@@ -297,3 +297,7 @@ addEventListener("resize",()=>{layout();draw()});
 const tick=()=>{if(onscreen&&!drag){if(!rm&&!hover)rot-=.08;rot+=vel;vel*=.92;if(Math.abs(vel)<.01)vel=0;draw()}requestAnimationFrame(tick)};
 layout();draw();requestAnimationFrame(tick);
 })();
+(()=>{document.querySelectorAll(".pc").forEach(f=>{const v=f.querySelector("video"),b=f.querySelector(".snd");const t=()=>{const m=!v.muted;document.querySelectorAll(".pc video").forEach(x=>{x.muted=true});document.querySelectorAll(".pc .snd").forEach(x=>x.textContent="🔇");v.muted=m;if(!m){v.play().catch(()=>{});b.textContent="🔊"}};b.addEventListener("click",t);v.addEventListener("click",t)});
+const r=document.querySelector("[data-w3r]");if(!r)return;const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+setInterval(()=>{const cs=[...r.querySelectorAll(".w3c:not([hidden])")];const i=cs.findIndex(c=>c.classList.contains("front"));if(i<0)return;const n=cs.length;
+cs.forEach((c,k)=>{const v=c.querySelector("video");if(!v)return;const d=Math.min((k-i+n)%n,(i-k+n)%n);if(d<=1&&!rm){if(v.paused){v.preload="auto";v.play().catch(()=>{})}}else if(!v.paused)v.pause()})},400)})();

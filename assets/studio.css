@@ -737,3 +737,38 @@ a.pj:hover{transform:translateY(-5px);border-color:var(--h);box-shadow:0 20px 60
 @media(max-width:480px){.agg{grid-template-columns:1fr}.mcg{grid-template-columns:1fr 1fr}.mcg .dx{grid-column:1/-1}.mcg .dx .mci{aspect-ratio:16/7}.ds b{font-size:16px}}
 .pp,.ps,.ag,.door{grid-template-columns:minmax(0,1fr)!important;place-content:start stretch!important;justify-items:stretch}
 .door .dgo{justify-self:start}
+
+/* ===== PLAYING CREATIVES ===== */
+[data-theme=bold] .hero.hplay{display:block;min-height:100svh;padding:0;position:relative;overflow:hidden;background:#07040f}
+.hplay .hc{position:relative;z-index:3;max-width:760px;padding:clamp(120px,16vh,180px) clamp(16px,5vw,72px) 80px}
+.hplay::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(7,4,15,.96) 0%,rgba(7,4,15,.82) 38%,rgba(7,4,15,.25) 70%,rgba(7,4,15,.55) 100%),linear-gradient(0deg,#07040f 0%,transparent 25%)}
+.hwall{position:absolute;inset:-20% -10% -20% 30%;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;transform:perspective(1400px) rotateY(-18deg) rotateX(8deg) rotateZ(-6deg);transform-origin:60% 50%}
+.hcol{display:grid;gap:14px;align-content:start;animation:hcol var(--d,40s) linear infinite;animation-delay:var(--o,0s)}
+.hcol:nth-child(even){animation-direction:reverse}
+@keyframes hcol{to{transform:translateY(-50%)}}
+.hcard{aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#1a1030;box-shadow:0 20px 50px rgba(0,0,0,.5);border:2px solid rgba(255,255,255,.12)}
+.hcard video{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.hwall{inset:-10% -30% -10% -20%;grid-template-columns:repeat(4,1fr);opacity:.55}.hwall .hcol:nth-child(5){display:none}.hplay::after{background:linear-gradient(0deg,#07040f 8%,rgba(7,4,15,.55) 55%,rgba(7,4,15,.7))}.hplay .hc{padding-top:130px}}
+@media(prefers-reduced-motion:reduce){.hcol{animation:none}}
+.play{padding:clamp(56px,8vw,110px) clamp(16px,4vw,48px);max-width:1440px;margin:0 auto}
+.playh{margin-bottom:20px}
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-flow:dense;gap:14px}
+.pc{position:relative;margin:0;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#140c28;border:2px solid rgba(255,255,255,.1);transition:transform .4s var(--ease),border-color .3s,box-shadow .3s}
+.pc.big{grid-column:span 2;grid-row:span 2}
+.pc:hover{transform:translateY(-6px) scale(1.015);border-color:var(--h);box-shadow:0 24px 60px -12px var(--h)}
+.pc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.pctag{position:absolute;top:10px;left:10px;font:700 10px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(7,4,15,.7);backdrop-filter:blur(6px);color:#fff}
+.snd{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(7,4,15,.7);color:#fff;font-size:15px;cursor:pointer}
+.pc figcaption{position:absolute;inset:auto 0 0 0;padding:44px 12px 12px;background:linear-gradient(transparent,rgba(7,4,15,.95));display:grid;gap:2px;pointer-events:none}
+.pc figcaption b{font:400 clamp(16px,1.6vw,22px)/1.05 var(--px,var(--sans));color:var(--h)}.pc figcaption span{font:700 11px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.06em;opacity:.8}.pc figcaption em{font:500 13px/1.3 var(--sans);font-style:normal}
+.pc.big figcaption b{font-size:clamp(24px,2.6vw,36px)}
+.row.ctr{justify-content:center;margin-top:28px}
+@media(max-width:1100px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.pgrid{grid-template-columns:1fr 1fr;gap:10px}.pc{border-radius:16px}.pc figcaption em{display:none}}
+.door{isolation:isolate}.door .dv{position:absolute;right:-10%;top:-10%;width:62%;height:120%;object-fit:cover;z-index:-1;border-radius:0;transform:rotate(6deg);opacity:.9;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.door .dn{z-index:0}
+.w3c video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.door{padding-top:0}.door .dv{position:relative;right:auto;top:auto;width:calc(100% + 48px);height:190px;margin:0 -24px 4px;transform:none;z-index:0;opacity:1;-webkit-mask-image:none;mask-image:none;border-bottom:2px solid #14062b;object-position:50% 30%}
+.door .dn{top:auto;bottom:-24px;right:-6px;font-size:120px}
+.door{padding-top:214px}.door .dv{position:absolute;left:0;right:0;top:0;width:100%;height:190px;margin:0}
