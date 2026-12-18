@@ -315,7 +315,7 @@ document.querySelectorAll(".tbig,.thero,.skbig").forEach(el=>{if(!matchMedia("(h
 (()=>{const it=document.getElementById("intro");if(!it)return;let seen=false;try{seen=sessionStorage.getItem("introSeen")==="1"}catch(e){}
 if(seen||matchMedia("(prefers-reduced-motion: reduce)").matches||new URLSearchParams(location.search).has("nointro"))return;
 const de=document.documentElement;it.classList.add("play");de.classList.add("intro-on");const v=it.querySelector("video");v&&v.play().catch(()=>{});
-const end=()=>{if(!it.isConnected)return;it.remove();de.classList.remove("intro-on");try{sessionStorage.setItem("introSeen","1")}catch(e){}};
+const end=()=>{if(!it.isConnected)return;it.remove();de.classList.remove("intro-on");try{sessionStorage.setItem("introSeen","1")}catch(e){}dispatchEvent(new Event("introdone"))};
 it.addEventListener("click",end);addEventListener("keydown",ev=>{if(ev.key==="Escape"||ev.key===" "||ev.key==="Enter")end()},{once:true});setTimeout(end,5900)})();
 (()=>{const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.querySelectorAll(".adtabs").forEach(g=>g.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;g.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));const f=b.dataset.f;
@@ -334,3 +334,12 @@ if("IntersectionObserver" in window)new IntersectionObserver(es=>{vis=es[0].isIn
 const place=()=>{const W=st.clientWidth,H=st.clientHeight,RX=W*.4,RY=H*.2;os.forEach((o,i)=>{const a=a0+i/os.length*Math.PI*2,d=Math.sin(a),x=Math.cos(a)*RX,y=d*RY+H*.04,sc=.74+.3*(d+1)/2;
 o.style.transform=`translate(-50%,-50%) translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;o.style.zIndex=d>0?Math.round(6+d*10):Math.round(4+d*3);o.classList.toggle("back",d<-.15)})};
 const loop=now=>{const dt=Math.min(64,now-last);last=now;if(vis&&!hov&&!rm)a0+=dt*.00016;if(vis)place();requestAnimationFrame(loop)};place();requestAnimationFrame(loop);addEventListener("resize",place)})();
+/* statics carousels: drag to scroll + 3D swing by distance from centre */
+(()=>{const rows=document.querySelectorAll("[data-sx]");if(!rows.length)return;const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+rows.forEach(r=>{const cards=[...r.children];
+const upd=()=>{if(rm)return;const c=r.getBoundingClientRect(),cx=c.left+c.width/2;cards.forEach(k=>{const b=k.getBoundingClientRect(),d=((b.left+b.width/2)-cx)/c.width;k.style.setProperty("--ry",Math.max(-28,Math.min(28,-d*40)).toFixed(1)+"deg");k.classList.toggle("on",Math.abs(d)<.12)})};
+let raf=0;const q=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;upd()})};r.addEventListener("scroll",q,{passive:true});addEventListener("resize",q);upd();
+let down=false,sx=0,sl=0,moved=0;r.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;down=true;moved=0;sx=e.clientX;sl=r.scrollLeft;r.classList.add("drag")});
+addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));r.scrollLeft=sl-dx});
+addEventListener("pointerup",()=>{if(!down)return;down=false;r.classList.remove("drag")});
+r.addEventListener("click",e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true)})})();
