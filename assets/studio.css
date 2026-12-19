@@ -1088,3 +1088,10 @@ html.intro-on{overflow:hidden}
 .mepic::after{content:"";position:absolute;left:8%;right:8%;bottom:-26px;height:22px;border-radius:50%;background:radial-gradient(rgba(255,62,165,.45),transparent 70%);filter:blur(6px)}
 .orb{width:19%}
 @media(max-width:860px){.mepic{width:min(50%,230px);top:37%}.orb{width:23%}}
+/* frameless: photo melts into the scene */
+.mepic{background:none;padding:0;border-radius:0;box-shadow:none;width:min(54%,380px);top:40%}
+.mepic img{border-radius:0;filter:drop-shadow(0 0 1px rgba(255,255,255,.25)) drop-shadow(-10px 0 28px rgba(39,227,255,.28)) drop-shadow(10px 0 28px rgba(255,62,165,.32))}
+.mepic::before{content:"";position:absolute;inset:-6% -14% 10%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,62,165,.30),rgba(39,227,255,.12) 55%,transparent);filter:blur(18px)}
+.mepic::after{display:none}
+.ioct img{border-radius:0;box-shadow:none;filter:drop-shadow(-10px 0 30px rgba(39,227,255,.35)) drop-shadow(10px 0 30px rgba(255,62,165,.4))}
+@media(max-width:860px){.mepic{width:min(58%,260px);top:38%}}
